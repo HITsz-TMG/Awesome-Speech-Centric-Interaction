@@ -290,9 +290,9 @@ Interaction**
 
 ### 3. Full-Duplex SLMs
 
-<!-- Upload Figure 5 to assets/figures/fig5_conversational_control.png -->
+<!-- Upload Figure 5 to assets/figures/fig5_full_duplex.png -->
 
-<div align="center"><img src="assets/figures/fig5_conversational_control.png" width="100%" alt="Conversational Control"/></div>
+<div align="center"><img src="assets/figures/fig5_full_duplex.png" width="100%" alt="Conversational Control"/></div>
 
 Full-duplex SLMs support concurrent listening and speaking.
 **Conversational Control** concerns whether, when, and with whom a
@@ -742,7 +742,7 @@ describe the work in one factual sentence (no promotional wording).
 | Figure 2 — Taxonomy | `fig2_taxonomy.png` |
 | Figure 3 — Speech Components | `fig3_speech_components.png` |
 | Figure 4 — Half-Duplex SLMs | `fig4_half_duplex.png` |
-| Figure 5 — Conversational Control | `fig5_conversational_control.png` |
+| Figure 5 — Conversational Control | `fig5_full_duplex.png` |
 | Figure 6 — Tool Interaction | `fig6_tool_interaction.png` |
 | Figure 7 — Agent Collaboration | `fig7_agent_collaboration.png` |
 | Figure 8 — Robotic Embodiment | `fig8_robotic_embodiment.png` |
