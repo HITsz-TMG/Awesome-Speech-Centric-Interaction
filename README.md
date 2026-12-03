@@ -1,23 +1,32 @@
 # Speech-Centric Interaction
 
+
 <div align="center">
-
-**[Survey Paper](#citation) · [Roadmap](#roadmap) ·
-[Taxonomy](#taxonomy) · [Datasets & Benchmarks](#datasets--benchmarks)**
-
+  
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Contributions
 Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](#contributing)
 
 </div>
 
+<div align="center">
+
+**[:house_with_garden: Project Page](https://github.com/HITsz-TMG/Awesome-Speech-Centric-Interaction)** | **[:memo: Paper (soon)](#)** | **[:black_nib: Citation](#citation)**
+
+</div>
+
+<div align="center">
+This repository accompanies our survey of <b>Speech-Centric Interaction</b>.
+</div>
+
+<div align="center">
+If you like project useful, please consider giving us a star ⭐. We welcome recommendations for uncovered work via issues or pull requests.
+</div>
+
+
 ## Our Vision
 
 **Towards Co-Perception, Co-Thinking, and Coordination.** We envision conversational intelligence that supports real-time shared perception, in-depth dialogue, and close collaboration between humans and AI systems. Speech-centric interaction connects ongoing conversation, task execution, and embodied action.
-
-## About
-
-This repository accompanies *Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs*. The collection covers papers, models, methods, components, frameworks, datasets, benchmarks, and other relevant resources. We aim to include all works covered by the survey and continuously add relevant new work.
 
 ## Contents
 
