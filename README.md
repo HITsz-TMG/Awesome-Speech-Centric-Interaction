@@ -567,6 +567,9 @@ backbone.
 
 ## Datasets & Benchmarks
 
+<div align="center"><img src="assets/figures/fig10_task.png" width="100%" alt="Speech Tasks"/></div>
+
+
 ### Spoken Response Generation
 
 **Training Sets**
