@@ -1,32 +1,23 @@
 # Speech-Centric Interaction
 
-
 <div align="center">
-  
+
+**[Survey Paper](#citation) · [Roadmap](#roadmap) ·
+[Taxonomy](#taxonomy) · [Datasets & Benchmarks](#datasets--benchmarks)**
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Contributions
 Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](#contributing)
 
 </div>
 
-<div align="center">
-
-**[:house_with_garden: Project Page](https://github.com/HITsz-TMG/Awesome-Speech-Centric-Interaction)** | **[:memo: Paper (soon)](#)** | **[:black_nib: Citation](#citation)**
-
-</div>
-
-<div align="center">
-This repository accompanies our survey of <b>Speech-Centric Interaction</b>.
-</div>
-
-<div align="center">
-If you like project useful, please consider giving us a star ⭐. We welcome recommendations for uncovered work via issues or pull requests.
-</div>
-
-
 ## Our Vision
 
 **Towards Co-Perception, Co-Thinking, and Coordination.** We envision conversational intelligence that supports real-time shared perception, in-depth dialogue, and close collaboration between humans and AI systems. Speech-centric interaction connects ongoing conversation, task execution, and embodied action.
+
+## About
+
+This repository accompanies *Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs*. The collection covers papers, models, methods, components, frameworks, datasets, benchmarks, and other relevant resources. We aim to include all works covered by the survey and continuously add relevant new work.
 
 ## Contents
 
@@ -88,30 +79,10 @@ The taxonomy connects the core research questions of speech-centric interaction 
 | [EnCodec](https://arxiv.org/abs/2210.13438)         | 2023     | TMLR      | RVQ acoustic codec     | Encoder–RVQ–decoder codec that compresses waveforms into multi-codebook acoustic tokens.                                                  | [Paper](https://arxiv.org/abs/2210.13438) · [Code](https://github.com/facebookresearch/encodec) · [Model](https://huggingface.co/facebook/encodec_24khz) |
 | [SpeechTokenizer](https://arxiv.org/abs/2308.16692) | 2024     | ICLR      | Semantic-distilled RVQ | Distills HuBERT semantics into the first RVQ layer while residual layers encode acoustic detail.                                          | [Paper](https://arxiv.org/abs/2308.16692) · [Code](https://github.com/ZhangXInFD/SpeechTokenizer/) · [Model](https://huggingface.co/OpenMOSS-Team/SpeechTokenizer) · [Project](https://0nutation.github.io/SpeechTokenizer.github.io/) |
 | [SPIRIT-LM](https://arxiv.org/abs/2402.05755)       | 2025     | TACL      | Units (+ pitch/style)  | Interleaves HuBERT units with text; the Expressive variant adds pitch and style tokens.                                                   | [Paper](https://arxiv.org/abs/2402.05755) · [Code](https://github.com/facebookresearch/spiritlm) · [Model](https://github.com/facebookresearch/spiritlm/blob/main/checkpoints/README.md) |
-
-#### Additional Works Covered by the Current Survey
-
-| Work      | Year | Focus                                    | Resources |
-|-----------|-----:|------------------------------------------|-------------------------------------------|
-| CosyVoice | 2024 | Supervised semantic speech tokenization  | [Paper](https://arxiv.org/abs/2407.05407) · [Code](https://github.com/QwenAudio/CosyVoice) · [Model](https://huggingface.co/FunAudioLLM/CosyVoice-300M-Instruct) |
-| DC-Spin   | 2025 | Speaker-invariant discrete speech tokens | [Paper](https://www.isca-archive.org/interspeech_2025/chang25_interspeech.html) |
+| [CosyVoice](https://arxiv.org/abs/2407.05407) | 2024 | arXiv | Supervised semantic (VQ) | Derives semantic tokens from a supervised multilingual ASR encoder; an LLM and conditional flow model perform text-to-speech synthesis. | [Paper](https://arxiv.org/abs/2407.05407) · [Code](https://github.com/QwenAudio/CosyVoice) · [Model](https://huggingface.co/FunAudioLLM/CosyVoice-300M-Instruct) |
+| [DC-Spin](https://www.isca-archive.org/interspeech_2025/chang25_interspeech.html) | 2025 | Interspeech | Semantic, speaker-invariant | Double-codebook speaker-invariant clustering extracts phonetic tokens that remain robust to speaker and input variations. | [Paper](https://www.isca-archive.org/interspeech_2025/chang25_interspeech.html) |
 
 #### 1.2 Continuous Speech Representation
-
-#### Additional Works Covered by the Current Survey
-
-| Work        | Year | Focus                                                | Resources |
-|-------------|-----:|------------------------------------------------------|-------------------------------------------|
-| AF-Whisper  | 2025 | Paralinguistic speech representation                 | [Paper (Audio Flamingo 3)](https://arxiv.org/abs/2507.08128) · [Code (Audio Flamingo 3)](https://github.com/NVIDIA/audio-flamingo) · [Project (Audio Flamingo 3)](https://research.nvidia.com/labs/adlr/AF3/) |
-| MELLE       | 2025 | Autoregressive mel-spectrogram generation            | [Paper](https://aclanthology.org/2025.acl-long.65/) · [Demo](https://melle-demo.github.io/) |
-| DiTAR       | 2025 | Autoregressive patch prediction with local diffusion | [Paper](https://proceedings.mlr.press/v267/jia25a.html) · [Demo](https://spicyresearch.github.io/ditar/) |
-| CALM        | 2026 | Consistency-based speech generation                  | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd51dbce305433cd60910dc5b0147be4-Abstract-Conference.html) · [Code (Pocket TTS)](https://github.com/kyutai-labs/pocket-tts) · [Demo](https://iclr-continuous-audio-language-models.github.io/) |
-| Cont-SPT    | 2025 | Continuous speech tokenization                       | [Paper](https://aclanthology.org/2025.findings-naacl.184/) · [Code](https://github.com/Yixing-Li/Continuous-Speech-Tokenizer) |
-| VibeVoice   | 2026 | Long-form multi-speaker speech generation            | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a473664dcd474b42147dd35a76311631-Abstract-Conference.html) · [Code](https://github.com/microsoft/VibeVoice) · [Model](https://huggingface.co/microsoft/VibeVoice-1.5B) |
-| wav2vec 2.0 | 2020 | Self-supervised speech representation                | [Paper](https://arxiv.org/abs/2006.11477) · [Code](https://github.com/facebookresearch/fairseq/blob/main/examples/wav2vec/README.md) · [Model](https://huggingface.co/facebook/wav2vec2-base) |
-| HuBERT      | 2021 | Masked prediction of clustered speech units          | [Paper](https://arxiv.org/abs/2106.07447) · [Code](https://github.com/pytorch/fairseq/tree/master/examples/hubert) |
-| WavLM       | 2022 | Speech representation with denoising                 | [Paper](https://arxiv.org/abs/2110.13900) · [Code](https://github.com/microsoft/unilm/blob/master/wavlm/README.md) · [Model](https://huggingface.co/microsoft/wavlm-large) |
-| Whisper     | 2023 | Large-scale weakly supervised speech recognition     | [Paper](https://arxiv.org/abs/2212.04356) · [Code](https://github.com/openai/whisper) · [Model](https://huggingface.co/openai/whisper-base) |
 
 **Speech Encoder / Speech Decoder**
 
@@ -123,6 +94,16 @@ The taxonomy connects the core research questions of speech-centric interaction 
 | [Mini-Omni](https://arxiv.org/abs/2408.16725)                | 2024     | arXiv        | Encoder           | Whisper features      | Frozen Whisper features enter the LLM through an adapter; output uses SNAC tokens (hybrid design).   | [Paper](https://arxiv.org/abs/2408.16725) · [Code](https://github.com/gpt-omni/mini-omni) · [Model](https://huggingface.co/gpt-omni/mini-omni) · [Data](https://huggingface.co/datasets/gpt-omni/VoiceAssistant-400K) |
 | [Spectron](https://arxiv.org/abs/2305.15255)                 | 2024     | ICLR         | Encoder + decoder | Spectrogram           | Uses unquantized spectrograms as both model input and prediction target.                             | [Paper](https://arxiv.org/abs/2305.15255) · [Data](https://github.com/google-research-datasets/LLAMA1-Test-Set) · [Demo](https://michelleramanovich.github.io/spectron/spectron) |
 | [SLAM-Omni](https://aclanthology.org/2025.findings-acl.115/) | 2025     | ACL Findings | Encoder           | Whisper features      | Aligns Whisper encoder features to the LLM space through a linear projector.                         | [Paper](https://aclanthology.org/2025.findings-acl.115/) · [Code (SLAM-LLM)](https://github.com/X-LANCE/SLAM-LLM/blob/main/examples/s2s/README.md) · [Data](https://huggingface.co/datasets/worstchan/VoiceAssistant-400K-SLAM-Omni) · [Project](https://slam-omni.github.io/) |
+| [AF-Whisper](https://arxiv.org/abs/2507.08128) | 2025 | arXiv | Speech / audio encoder | Continuous audio embeddings | Audio Flamingo 3 component jointly representing speech, sound, and music, including non-lexical acoustic information. | [Paper (Audio Flamingo 3)](https://arxiv.org/abs/2507.08128) · [Code (Audio Flamingo 3)](https://github.com/NVIDIA/audio-flamingo) · [Project (Audio Flamingo 3)](https://research.nvidia.com/labs/adlr/AF3/) · [Model (Audio Flamingo 3)](https://huggingface.co/nvidia/audio-flamingo-3) |
+| [MELLE](https://aclanthology.org/2025.acl-long.65/) | 2025 | ACL | Speech decoder | Continuous mel-spectrogram frames | Autoregressively generates mel frames with regression, spectrogram flux loss, and variational sampling; no vector quantization. | [Paper](https://aclanthology.org/2025.acl-long.65/) · [Demo](https://melle-demo.github.io/) |
+| [DiTAR](https://proceedings.mlr.press/v267/jia25a.html) | 2025 | ICML | Speech decoder | Continuous speech-latent patches | An autoregressive model predicts patch context and a local diffusion Transformer generates each patch. | [Paper](https://proceedings.mlr.press/v267/jia25a.html) · [Demo](https://spicyresearch.github.io/ditar/) |
+| [CALM](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd51dbce305433cd60910dc5b0147be4-Abstract-Conference.html) | 2026 | ICLR | Speech / audio decoder | Continuous audio-VAE frames | A Transformer conditions an MLP consistency model to generate the next continuous audio frame; Pocket TTS is the released speech model. | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd51dbce305433cd60910dc5b0147be4-Abstract-Conference.html) · [Code (Pocket TTS)](https://github.com/kyutai-labs/pocket-tts) · [Demo](https://iclr-continuous-audio-language-models.github.io/) · [Model (Pocket TTS; gated)](https://huggingface.co/kyutai/pocket-tts) |
+| [Cont-SPT](https://aclanthology.org/2025.findings-naacl.184/) | 2025 | NAACL Findings | Speech tokenizer (encoder–decoder) | Continuous speech latents | Avoids vector quantization to preserve speech information and improve continuity in text-to-speech generation. | [Paper](https://aclanthology.org/2025.findings-naacl.184/) · [Code](https://github.com/Yixing-Li/Continuous-Speech-Tokenizer) |
+| [VibeVoice](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a473664dcd474b42147dd35a76311631-Abstract-Conference.html) | 2026 | ICLR | Speech tokenizer + decoder | Continuous speech latents (7.5 Hz) | Low-rate continuous tokenizers and next-token diffusion support expressive, long-form generation with multiple speakers. | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a473664dcd474b42147dd35a76311631-Abstract-Conference.html) · [Code](https://github.com/microsoft/VibeVoice) · [Model](https://huggingface.co/microsoft/VibeVoice-1.5B) |
+| [wav2vec 2.0](https://arxiv.org/abs/2006.11477) | 2020 | NeurIPS | Speech encoder | Continuous contextual embeddings | Learns contextual speech features through masked contrastive prediction against quantized latent targets. | [Paper](https://arxiv.org/abs/2006.11477) · [Code](https://github.com/facebookresearch/fairseq/blob/main/examples/wav2vec/README.md) · [Model](https://huggingface.co/facebook/wav2vec2-base) |
+| [HuBERT](https://arxiv.org/abs/2106.07447) | 2021 | IEEE/ACM TASLP | Speech encoder | Continuous contextual embeddings | Masked prediction of offline cluster assignments learns speech representations from unlabeled audio. | [Paper](https://arxiv.org/abs/2106.07447) · [Code](https://github.com/pytorch/fairseq/tree/master/examples/hubert) |
+| [WavLM](https://arxiv.org/abs/2110.13900) | 2022 | IEEE JSTSP | Speech encoder | Continuous contextual embeddings | Combines masked speech prediction with denoising to retain content, speaker, and paralinguistic information. | [Paper](https://arxiv.org/abs/2110.13900) · [Code](https://github.com/microsoft/unilm/blob/master/wavlm/README.md) · [Model](https://huggingface.co/microsoft/wavlm-large) |
+| [Whisper](https://arxiv.org/abs/2212.04356) | 2023 | ICML | Speech encoder | Continuous features from log-mel input | The encoder of a large-scale weakly supervised ASR / translation model supplies transferable speech features. | [Paper](https://arxiv.org/abs/2212.04356) · [Code](https://github.com/openai/whisper) · [Model](https://huggingface.co/openai/whisper-base) |
 
 ### 2. Half-Duplex SLMs
 
@@ -155,13 +136,6 @@ systems, and native end-to-end models.
 | [Sequicity](https://aclanthology.org/P18-1133/)         | 2018     | ACL        | Model        | Text                     | Seq2seq           | –              | Single seq2seq model with an explicit belief span.                                             | [Paper](https://aclanthology.org/P18-1133/)  |
 | [SimpleTOD](https://arxiv.org/abs/2005.00796)           | 2020     | NeurIPS    | Model        | Text                     | Causal LM         | Autoregressive | Serializes belief state, dialogue act, and response for one causal LM.                         | [Paper](https://arxiv.org/abs/2005.00796) · [Code](https://github.com/salesforce/simpletod) |
 | [SOLOIST](https://aclanthology.org/2021.tacl-1.49/)     | 2021     | TACL       | Model        | Text                     | Pretrained LM     | Autoregressive | Pretrained autoregressive LM subsumes classical modules; transfer learning + machine teaching. | [Paper](https://aclanthology.org/2021.tacl-1.49/) · [Code](https://github.com/pengbaolin/soloist) |
-
-#### Additional Works Covered by the Current Survey
-
-| Work           | Year | Focus                                         | Resources |
-|----------------|-----:|-----------------------------------------------|-------------------------------------------|
-| LTS-VoiceAgent | 2026 | Semantically triggered response preparation   | [Paper](https://arxiv.org/abs/2601.19952) |
-| DDTSR          | 2026 | Discourse-aware dual-track streaming response | [Paper](https://arxiv.org/abs/2602.23266)|
 
 **Modern Cascades and Capability Integration**
 
@@ -209,13 +183,6 @@ systems, and native end-to-end models.
 
 #### 2.3 Native End-to-End
 
-#### Additional Works Covered by the Current Survey
-
-| Work                    | Year | Focus                                                       | Resources |
-|-------------------------|-----:|-------------------------------------------------------------|------------------|
-| GPT-Realtime-2.1        | 2026 | Native speech interaction with reasoning and tool use       | [Project](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) |
-| Qwen-Audio 3.1 Realtime | 2026 | Acoustic-semantic turn control and target-speaker filtering | [Paper](https://arxiv.org/abs/2609.25176) · [Project](https://qwenaudio.github.io/qwen-audio-3.1-realtime/) |
-
 **From Speech Language Modeling to Real-Time Speech-to-Speech
 Interaction**
 
@@ -245,6 +212,7 @@ Interaction**
 |-----------------------------------------------------------|----------|-----------|------------------|-------------------------------|------------------------------------------------------------------------------------------------------|-----------|
 | [Step-Audio 2](https://arxiv.org/abs/2507.16632)          | 2025     | arXiv     | StepFun          | Latent encoder + audio tokens | Audio-native reasoning with reasoning-oriented RL; paralinguistics shape both content and rendering. | [Paper](https://arxiv.org/abs/2507.16632) · [Code](https://github.com/stepfun-ai/Step-Audio2) · [Model](https://huggingface.co/stepfun-ai/Step-Audio-2-mini) · [Data (StepEval-Audio-Paralinguistic)](https://huggingface.co/datasets/stepfun-ai/StepEval-Audio-Paralinguistic) · [Data (StepEval-Audio-Toolcall)](https://huggingface.co/datasets/stepfun-ai/StepEval-Audio-Toolcall) |
 | [MOSS-Speech](https://openreview.net/forum?id=zjaV5zmlkl) | 2025     | ICLR      | SII, FDU, MOSI   | Direct speech pathway         | Modality-specific layer splitting and frozen pretraining reduce explicit text mediation.             | [Paper](https://arxiv.org/abs/2510.00499) · [Code](https://github.com/OpenMOSS/MOSS-Speech) · [Model](https://huggingface.co/collections/OpenMOSS-Team/moss-speech) · [Project](https://moss-speech.open-moss.com/) |
+| [Qwen-Audio 3.1 Realtime](https://arxiv.org/abs/2609.25176) | 2026 | arXiv | Alibaba | Proprietary native audio | Model-family report covering audio reasoning, tool use, and acoustic-semantic coordination, including full-duplex background-speech suppression; distinct from the Plus deployment mode below. | [Paper](https://arxiv.org/abs/2609.25176) · [Project](https://qwenaudio.github.io/qwen-audio-3.1-realtime/) |
 
 **Industrial Deployment**
 
@@ -313,22 +281,6 @@ backbone.
 
 #### 3.3 Native Dynamic Interaction
 
-#### Additional Works Covered by the Current Survey
-
-| Work                    | Year | Focus                                                 | Resources |
-|-------------------------|-----:|-------------------------------------------------------|-----------------------------------------------------------------|
-| AdaptDuplex             | 2026 | Adaptive conversational-control update windows        | [Paper](https://arxiv.org/abs/2609.29217) · [Project](https://adaptduplex.github.io/) |
-| DuplexCascade           | 2026 | VAD-free cascaded full-duplex interaction             | [Paper](https://arxiv.org/abs/2603.09180) · [Code](https://github.com/sbintuitions/DuplexCascade) · [Model](https://huggingface.co/sbintuitions/DuplexCascade) · [Demo](https://sbintuitions.github.io/DuplexCascadeDemo/) |
-| DuplexSLA               | 2026 | Synchronized speech, language, and action             | [Paper](https://arxiv.org/abs/2605.20755) · [Code](https://github.com/hyzhang24/DuplexSLA) · [Project](https://hyzhang24.github.io/DuplexSLA/) |
-| BayLing-Duplex          | 2026 | Native autoregressive full-duplex dialogue            | [Paper](https://arxiv.org/abs/2606.14528) · [Code](https://github.com/BayLing-Models/BayLing-Duplex) · [Model](https://huggingface.co/BayLing-Models/BayLing-Duplex) |
-| SyncLLM                 | 2024 | Concurrent speech-chunk prediction and replacement    | [Paper](https://aclanthology.org/2024.emnlp-main.1192/) · Project: TBD |
-| OmniFlatten             | 2025 | Flattened multimodal conversational sequence          | [Paper](https://aclanthology.org/2025.acl-long.709/) · [Demo](https://omniflatten.github.io/) |
-| NTPP                    | 2025 | Pairwise causal prediction of parallel speech streams | [Paper](https://arxiv.org/abs/2506.00975) · [Code](https://github.com/Chaos96/NTPP) · [Model](https://huggingface.co/aigc-x/NTPP) |
-| DuplexJev               | 2026 | Speech-decision readout without full decoding         | [Paper](https://arxiv.org/abs/2610.02638) · [Code](https://github.com/adventists-ai/duplexjev) · [Model](https://huggingface.co/adventists-ai/DuplexJev-4B-Para) |
-| F-Actor                 | 2026 | Prompt-conditioned conversational behavior            | [Paper](https://arxiv.org/abs/2601.11329) · [Code](https://github.com/MaikeZuefle/f-actor) · [Model](https://huggingface.co/maikezu/f-actor) · [Data](https://huggingface.co/datasets/maikezu/f-actor-behavior-sd-mimi) |
-| Interactivity Alignment | 2026 | Multi-objective interaction alignment                 | [Paper](https://arxiv.org/abs/2606.11167) · [Data](https://huggingface.co/datasets/kyutai/interactivity-alignment-samples) |
-| MoshiRAG                | 2026 | Asynchronous knowledge retrieval during dialogue      | [Paper](https://arxiv.org/abs/2604.12928) · [Code](https://github.com/kyutai-labs/moshi-rag) · [Model](https://huggingface.co/collections/kyutai/moshirag-release) |
-
 **Multi-Stream Parallel Modeling**
 
 | **Name**                                                  | **Year** | **Venue** | **Sequence Layout**            | **Highlight**                                                                                                        | Resources |
@@ -338,12 +290,14 @@ backbone.
 | [Fun-Audio-Chat-Duplex](https://arxiv.org/abs/2512.20156) | 2025     | arXiv     | Dual-resolution (5 Hz / 25 Hz) | Shared 5 Hz backbone with a 25 Hz speech refinement head; 99.94% turn-taking success on UltraEval-Audio duplex test. | [Paper](https://arxiv.org/abs/2512.20156) · [Code (Fun-Audio-Chat)](https://github.com/FunAudioLLM/Fun-Audio-Chat) · [Project](https://qwenaudio.github.io/funaudiochat/) |
 | [LSLM](https://arxiv.org/abs/2408.02622)                  | 2025     | AAAI      | Listening + speaking channels  | Fuses a streaming SSL listening channel into token-based speaking for real-time turn and interruption detection.     | [Paper](https://arxiv.org/abs/2408.02622) · [Demo](https://ddlbojack.github.io/LSLM) |
 | [NTPP](https://arxiv.org/abs/2506.00975)                  | 2025     | ICML      | Dual-channel token pairs       | Jointly predicts token pairs of both channels to model overlap, backchannel, and pauses.                             | [Paper](https://arxiv.org/abs/2506.00975) · [Code](https://github.com/Chaos96/NTPP) · [Model](https://huggingface.co/aigc-x/NTPP) |
+| [DuplexSLA](https://arxiv.org/abs/2605.20755) | 2026 | arXiv | User audio + assistant audio + action stream (160 ms) | Synchronizes listening, speech generation, planning, and structured tool calls on a shared chunk timeline with native turn control. | [Paper](https://arxiv.org/abs/2605.20755) · [Code](https://github.com/hyzhang24/DuplexSLA) · [Project](https://hyzhang24.github.io/DuplexSLA/) |
+| [MoshiRAG](https://arxiv.org/abs/2604.12928) | 2026 | arXiv | Full-duplex speech streams + asynchronous retrieval | Selectively retrieves external knowledge while conversation continues, grounding factual replies without blocking the duplex interface. | [Paper](https://arxiv.org/abs/2604.12928) · [Code](https://github.com/kyutai-labs/moshi-rag) · [Model](https://huggingface.co/collections/kyutai/moshirag-release) |
 
 **Flattened Sequences and Chunk-Based Alternation**
 
 | **Name**                                                   | **Year** | **Venue** | **Sequence Layout**                          | **Highlight**                                                                                                 | Resources |
 |------------------------------------------------------------|----------|-----------|----------------------------------------------|---------------------------------------------------------------------------------------------------------------|-----------|
-| [SyncLLM](https://aclanthology.org/2024.emnlp-main.1192/)  | 2024     | EMNLP     | Fixed-duration chunk alternation             | Estimates the not-yet-arrived user chunk to prepare the next reply, then replaces it with the observed input. | [Paper](https://aclanthology.org/2024.emnlp-main.1192/) · Project: TBD |
+| [SyncLLM](https://aclanthology.org/2024.emnlp-main.1192/)  | 2024     | EMNLP     | Fixed-duration chunk alternation             | Estimates the not-yet-arrived user chunk to prepare the next reply, then replaces it with the observed input. | [Paper](https://aclanthology.org/2024.emnlp-main.1192/) |
 | [OmniFlatten](https://aclanthology.org/2025.acl-long.709/) | 2025     | ACL       | Flattened user-speech / text / speech chunks | Progressive modality → half-duplex → full-duplex training of a standard GPT; silence tokens fill gaps.        | [Paper](https://aclanthology.org/2025.acl-long.709/) · [Demo](https://omniflatten.github.io/) |
 | [MiniCPM-o 4.5](https://arxiv.org/abs/2604.27393)          | 2026     | arXiv     | Time-window interleaving (TAIL)              | Time-Aligned Interleaving adjusts text per chunk to playback progress so text does not run ahead of speech.   | [Paper](https://arxiv.org/abs/2604.27393) · [Code (MiniCPM)](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
 
@@ -354,6 +308,7 @@ backbone.
 | [SALMONN-omni](https://arxiv.org/abs/2505.17060)       | 2025     | NeurIPS   | Chunked continuous features + <shift>/<think>   | State tokens trigger listen–speak transitions; DPO separates interruptions from acknowledgments.                     | [Paper](https://arxiv.org/abs/2505.17060) · [Code (SALMONN)](https://github.com/bytedance/SALMONN) |
 | [BayLing-Duplex](https://arxiv.org/abs/2606.14528)     | 2026     | arXiv     | Flattened sequence with fine-grained end states | Separates text-end from speech-end; silence-token down-weighting raises 3 s turn-taking success from 60.3% to 88.9%. | [Paper](https://arxiv.org/abs/2606.14528) · [Code](https://github.com/BayLing-Models/BayLing-Duplex) · [Model](https://huggingface.co/BayLing-Models/BayLing-Duplex) |
 | [Covo-Audio-Chat-FD](https://arxiv.org/abs/2602.09823) | 2026     | arXiv     | THINK / SHIFT / BREAK tokens                    | Output stream continuously emits control tokens that start and stop speaking.                                        | [Paper](https://arxiv.org/abs/2602.09823) · [Code (Covo-Audio)](https://github.com/Tencent/Covo-Audio) |
+| [AdaptDuplex](https://arxiv.org/abs/2609.29217) | 2026 | arXiv | Adaptive windows + explicit behavior tokens | Extends Qwen3-Omni with variable control windows, bounded text–speech lead, and non-blocking reasoning; token logits expose runtime behavior control. | [Paper](https://arxiv.org/abs/2609.29217) · [Project](https://adaptduplex.github.io/) |
 
 **Interaction Training and Behavior Control**
 
@@ -384,27 +339,22 @@ backbone.
 | [AudioGPT](https://arxiv.org/abs/2304.12995)       | 2024     | AAAI      | Speech/text → ChatGPT → audio models              | ChatGPT plans and invokes audio foundation models through ASR/TTS interfaces.            | [Paper](https://arxiv.org/abs/2304.12995) · [Code](https://github.com/AIGC-Audio/AudioGPT) · [Project](https://aigc-audio.github.io/AudioGPT.github.io/) |
 | [AudioToolAgent](https://arxiv.org/abs/2510.02995) | 2025     | arXiv     | Central LLM → audio QA / ASR tools                | Central LLM selects tools, issues follow-up queries, and arbitrates conflicting outputs. | [Paper](https://arxiv.org/abs/2510.02995) · [Code](https://github.com/GLJS/AudioToolAgent) |
 | [AURA](https://arxiv.org/abs/2506.23049)           | 2025     | arXiv     | Speech → ReAct → calendar/contacts/email/web APIs | Speech-to-speech task agent handling compound multi-turn goals with external tools.      | [Paper](https://arxiv.org/abs/2506.23049) |
+| [SIA](https://arxiv.org/abs/2605.13360) | 2026 | arXiv | Streaming inputs → asynchronous reasoning / tools | Speculative tool calls overlap incoming information and external execution; subsequent inputs can revise an earlier speculative action. | [Paper](https://arxiv.org/abs/2605.13360) |
 
-**Native Omni Tool Use**
+**Native Omni Tool Use and Runtime Coordination**
 
 | **Name**                                          | **Year** | **Venue** | **Loop**                                   | **Highlight**                                                                                      | Resources |
 |---------------------------------------------------|----------|-----------|--------------------------------------------|----------------------------------------------------------------------------------------------------|-----------|
 | [Gander](https://arxiv.org/abs/2609.08977)        | 2026     | arXiv     | Cerebellum ↔ Brain via tool calls          | Real-time interaction layer and task layer connected by tool calling and an orchestration runtime. | [Paper](https://arxiv.org/abs/2609.08977) · [Code](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) · [Model](https://huggingface.co/Gander-Omni/Gander) · [Project](https://omni-interaction-gander.github.io/Omni-Interaction-Agent/) |
 | [Qwen3.5-Omni](https://arxiv.org/abs/2604.15804)  | 2026     | arXiv     | Omni Thinker → WebSearch / FunctionCall    | Native omni model with autonomous web search and complex function calling.                         | [Paper](https://arxiv.org/abs/2604.15804) · [Demo](https://huggingface.co/spaces/Qwen/Qwen3.5-Omni-Online-Demo) |
 | [SpeechAgent-R](https://arxiv.org/abs/2608.01881) | 2026     | arXiv     | Raw audio → acoustic skills/tools → answer | Multi-turn RL learns to coordinate tools whose intermediate results feed later audio reasoning.    | [Paper](https://arxiv.org/abs/2608.01881) |
-
-#### Additional Works Covered by the Current Survey
-
-| Work                 | Year | Focus                                                           | Resources |
-|----------------------|-----:|-----------------------------------------------------------------|-------------------------------------------------|
-| SIA                  | 2026 | Revision of speculative tool calls during streaming interaction | [Paper](https://arxiv.org/abs/2605.13360) |
-| StepAudio 3 Realtime | 2026 | Spoken task updates and real-time interaction                   | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
-| Qwen-Audio-Agent     | 2026 | Task cancellation and delegated speech-agent execution          | [Paper](https://arxiv.org/abs/2609.25195) · [Code](https://github.com/QwenAudio/qwen-audio-agent) · [Project](https://qwenaudio.github.io/qwen-audio-agent/getting-started/quickstart) |
-| DuplexAgent-RSI      | 2026 | Versioned task state and stale-result handling                  | [Paper](https://arxiv.org/abs/2610.11299) · [Demo](https://amphionteam.github.io/DuplexAgent-RSI-Demo/) |
-| PACE                 | 2026 | Playback-aware repair of interrupted dialogue context           | [Paper](https://arxiv.org/abs/2608.07631) |
-| VoxMind              | 2026 | Spoken reasoning and on-demand tool retrieval                   | [Paper](https://aclanthology.org/2026.acl-long.459/) · [Code](https://github.com/MM-Speech/VoxMind) · [Model](https://huggingface.co/leungtianle/VoxMind) · [Data](https://huggingface.co/datasets/leungtianle/AgentChat) |
-| SpeechGym            | 2026 | Tool-use and spoken-response policy training                    | [Paper](https://arxiv.org/abs/2608.26432) |
-| Duopra               | 2026 | Full-duplex conversation and agency                             | [Code](https://github.com/cyChen2003/duopra) · [Model](https://huggingface.co/Chechen123/Duopra) · [Project](https://cychen2003.github.io/duopra/) |
+| [StepAudio 3 Realtime](https://arxiv.org/abs/2609.14005) | 2026 | arXiv | Listen / converse / think / act with asynchronous tools | Parallel private reasoning and spoken delivery support real-time task updates, turn-taking, and tool execution. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
+| [Qwen-Audio-Agent](https://arxiv.org/abs/2609.25195) | 2026 | arXiv | Frontend → direct tools or delegated backend → runtime | Separates speech interruption from task cancellation and execution completion from result delivery; tracks ongoing tasks across asynchronous events. | [Paper](https://arxiv.org/abs/2609.25195) · [Code](https://github.com/QwenAudio/qwen-audio-agent) · [Project](https://qwenaudio.github.io/qwen-audio-agent/getting-started/quickstart) |
+| [DuplexAgent-RSI](https://arxiv.org/abs/2610.11299) | 2026 | arXiv | Duplex frontend ↔ modular harness ↔ delegated agents | Coordinates acceptance, progress, cancellation, replacement, and result delivery; trace-based recursive improvement repairs the collaboration harness. | [Paper](https://arxiv.org/abs/2610.11299) · [Demo](https://amphionteam.github.io/DuplexAgent-RSI-Demo/) |
+| [PACE](https://arxiv.org/abs/2608.07631) | 2026 | arXiv | Client playback boundary → context repair → voice model | Provider-independent middleware removes unplayed assistant content after interruption, keeping dialogue context aligned with what the user could hear. | [Paper](https://arxiv.org/abs/2608.07631) |
+| [VoxMind](https://aclanthology.org/2026.acl-long.459/) | 2026 | ACL | Speech → structured reasoning → dynamic tool retrieval | Think-before-Speak planning and an asynchronous retrieval agent decouple toolset size from spoken-response latency. | [Paper](https://aclanthology.org/2026.acl-long.459/) · [Code](https://github.com/MM-Speech/VoxMind) · [Model](https://huggingface.co/leungtianle/VoxMind) · [Data](https://huggingface.co/datasets/leungtianle/AgentChat) |
+| [SpeechGym](https://arxiv.org/abs/2608.26432) | 2026 | arXiv | Audio-native agent ↔ spoken user simulator ↔ tools | Trains spoken tool-use policies end to end with per-turn process rewards in a local audio-native interaction environment. | [Paper](https://arxiv.org/abs/2608.26432) |
+| [Duopra](https://arxiv.org/abs/2611.25773) | 2026 | arXiv | Full-duplex speech model → direct tools or backend-as-tool | Jointly learns conversational control and task execution, including timely invocation and argument revision after spoken corrections. | [Code](https://github.com/cyChen2003/duopra) · [Model](https://huggingface.co/Chechen123/Duopra) · [Project](https://cychen2003.github.io/duopra/) · [Paper](https://arxiv.org/abs/2611.25773) |
 
 #### 4.2 Interaction with Agents
 
@@ -419,6 +369,8 @@ backbone.
 | [Gander](https://arxiv.org/abs/2609.08977)                                | 2026     | arXiv     | Cerebellum / orchestrator / cerebrum  | Explicit task lifecycle (create, continue, fork, cancel, return); FDB-v3 Pass@1 0.400 end-to-end vs. 0.520 backend-only.       | [Paper](https://arxiv.org/abs/2609.08977) · [Code](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent) · [Model](https://huggingface.co/Gander-Omni/Gander) · [Project](https://omni-interaction-gander.github.io/Omni-Interaction-Agent/) |
 | [GPT-Live](https://openai.com/index/introducing-gpt-live/)                | 2026     | Product   | Full-duplex frontend → frontier model | Full-duplex voice frontend keeps the conversation while search and deep reasoning run behind an asynchronous boundary.         | [Project](https://openai.com/index/introducing-gpt-live/) |
 | [Interaction Models](https://thinkingmachines.ai/blog/interaction-models) | 2026     | Blog      | Real-time model → background model    | Real-time audio/video/text model asynchronously delegates long reasoning and tool tasks to a background model sharing context. | [Project](https://thinkingmachines.ai/blog/interaction-models) |
+| [SALMONN-duo](https://arxiv.org/abs/2609.34247) | 2026 | arXiv | Fast duplex system 1 + asynchronous deliberative system 2 | Learns when to answer directly or delegate, then integrates returned results while keeping the speech frontend responsive. | [Paper](https://arxiv.org/abs/2609.34247) |
+| [Frontend–Backend](https://arxiv.org/abs/2609.19334) | 2026 | arXiv | Duplex speech-to-text frontend → text backend → streaming TTS | A delegation token routes streaming transcripts to a tool-capable backend; prefill-and-repeat injects results into the ongoing frontend conversation. | [Paper](https://arxiv.org/abs/2609.19334) · [Demo](https://huggingface.co/spaces/frontend-backend-duplex/demo) |
 
 **Peer-to-Peer and Manager–Specialist Collaboration**
 
@@ -430,21 +382,13 @@ backbone.
 | [Orchestra-o1](https://arxiv.org/abs/2606.13707) | 2026     | arXiv     | Orchestrator + specialized sub-agents | Decomposes omnimodal (incl. audio) tasks and executes specialized sub-agents in parallel.                        | [Paper](https://arxiv.org/abs/2606.13707) · [Code](https://github.com/zfkarl/Orchestra-o1) · [Model](https://huggingface.co/Karl28/Orchestra-o1-8B) |
 | [STEAMROLLER](https://arxiv.org/abs/2601.10223)  | 2026     | AAAI      | Repair agents + master agent          | Parallel repair agents fix stuttered ASR transcripts; gains saturate after a few agents while latency grows.     | [Paper](https://arxiv.org/abs/2601.10223) |
 
-#### Additional Works Covered by the Current Survey
-
-| Work               | Year | Focus                                                    | Resources |
-|--------------------|-----:|----------------------------------------------------------|-------------------------------------------------------------------------|
-| SALMONN-duo        | 2026 | Frontend–backend spoken-agent delegation                 | [Paper](https://arxiv.org/abs/2609.34247) |
-| Interaction Models | 2026 | Real-time frontend and asynchronous background execution | [Project](https://thinkingmachines.ai/blog/interaction-models) |
-| Frontend–Backend   | 2026 | Delegated execution with a responsive speech frontend    | [Paper](https://arxiv.org/abs/2609.19334) · [Demo](https://huggingface.co/spaces/frontend-backend-duplex/demo) |
-
 #### 4.3 Interaction with Robotic Embodiment
 
 <!-- Upload the corresponding survey figure to assets/figures/fig8_robotic_embodiment.png -->
 
 <div align="center"><img src="assets/figures/fig8_robotic_embodiment.png" width="100%" alt="Robotic Embodiment"/></div>
 
-**Grounding Spoken Instructions**
+**Grounding Spoken Instructions and Acoustic Cues**
 
 | **Name**                                        | **Year** | **Venue**   | **Setting**      | **Highlight**                                                                                                 | Resources |
 |-------------------------------------------------|----------|-------------|------------------|---------------------------------------------------------------------------------------------------------------|-----------|
@@ -452,6 +396,7 @@ backbone.
 | [ASR–LLM–VLM](https://arxiv.org/abs/2403.12273) | 2024     | arXiv       | Real robot       | Connects speech recognition with pretrained language and vision models to produce robot commands.             | [Paper](https://arxiv.org/abs/2403.12273) · [Code](https://github.com/LinusNEP/TCC_IRoNL) · [Project](https://sites.google.com/view/multimodalautonomousagentsinte/home) |
 | [NMM-HRI](https://arxiv.org/abs/2501.00785)     | 2025     | IEEE RAM    | Real manipulator | Fuses transcribed speech, pointing posture, and RGB-D observations to resolve object and location references. | [Paper](https://arxiv.org/abs/2501.00785) · [Code](https://github.com/laiyuzhi/NMM-HRI) |
 | [VLAS](https://arxiv.org/abs/2502.13508)        | 2025     | ICLR        | Manipulation     | Action policy conditioned directly on speech and images; Voice RAG retrieves speaker-specific knowledge.      | [Paper](https://arxiv.org/abs/2502.13508) · [Code](https://github.com/whichwhichgone/VLAS) |
+| [HEAR](https://arxiv.org/abs/2603.16086) | 2026 | arXiv | Sound-centric manipulation (VSLA) | Retains transient acoustic evidence across action-execution gaps and predicts future audio to guide control; studies environmental sound rather than spoken dialogue output. | [Paper](https://arxiv.org/abs/2603.16086) · [Code](https://github.com/IRMVLab/HEAR) · [Data](https://huggingface.co/datasets/biubiu2/OpenX-Sound) |
 
 **Corrections during Execution**
 
@@ -466,6 +411,7 @@ backbone.
 | **Name**                                     | **Year** | **Venue** | **Setting** | **Highlight**                                                                                                    | Resources |
 |----------------------------------------------|----------|-----------|-------------|------------------------------------------------------------------------------------------------------------------|-----------|
 | [RoboOmni](https://arxiv.org/abs/2510.23763) | 2026     | ICLR      | Real robot  | Infers implicit intent from conversation, environmental sound, and vision, then confirms verbally before acting. | [Paper](https://arxiv.org/abs/2510.23763) · [Code](https://github.com/OpenMOSS/RoboOmni) · [Model](https://huggingface.co/OpenMOSS-Team/RoboOmni) · [Data](https://huggingface.co/datasets/OpenMOSS-Team/OmniAction) |
+| [KnowNo](https://proceedings.mlr.press/v229/ren23a.html) | 2023 | CoRL | Simulated and real robot planning | Calibrates LLM-planner uncertainty with conformal prediction and requests clarification when the intended action is ambiguous. | [Paper](https://proceedings.mlr.press/v229/ren23a.html) · [Code](https://github.com/google-research/google-research/blob/master/language_model_uncertainty/README.md) · [Project](https://robot-help.github.io/) |
 
 **Full-Duplex Embodied Interaction**
 
@@ -476,32 +422,11 @@ backbone.
 | [MIRA](https://arxiv.org/abs/2609.24547)             | 2026     | arXiv     | Embodied companion     | Interruptible social behavior and co-speech motion; 466 ms median speech-onset-to-abort-dispatch latency. | [Paper](https://arxiv.org/abs/2609.24547) · [Project](https://gagajian.github.io/MIRA/) |
 | [Pepper Framework](https://arxiv.org/abs/2603.21013) | 2026     | arXiv     | Pepper robot           | Mutes the microphone during speech (no echo cancellation) and uses touchscreen interruption instead.      | [Paper](https://arxiv.org/abs/2603.21013) · [Code](https://github.com/studerus/pepper-android-realtime-chat) |
 
-#### Additional Works Covered by the Current Survey
-
-| Work   | Year | Focus                                                         | Resources |
-|--------|-----:|---------------------------------------------------------------|------------------|
-| KnowNo | 2023 | Uncertainty-aware clarification before robot action           | [Paper](https://proceedings.mlr.press/v229/ren23a.html) · [Code](https://github.com/google-research/google-research/blob/master/language_model_uncertainty/README.md) · [Project](https://robot-help.github.io/) |
-| HEAR   | 2026 | Retention of transient acoustic evidence for embodied control | [Paper](https://arxiv.org/abs/2603.16086) · [Code](https://github.com/IRMVLab/HEAR) · [Data](https://huggingface.co/datasets/biubiu2/OpenX-Sound) |
-
 #### 4.4 Interaction with Self-Memory and Lifelong Context
 
 <!-- Upload the corresponding survey figure to assets/figures/fig9_memory_interaction.png -->
 
 <div align="center"><img src="assets/figures/fig9_memory_interaction.png" width="100%" alt="Memory Interaction"/></div>
-
-#### Additional Works Covered by the Current Survey
-
-| Work                                        | Year | Focus                                                      | Resources |
-|---------------------------------------------|-----:|------------------------------------------------------------|------------------|
-| VoiceTrace                                  | 2026 | Speaker-conditioned speech retrieval                       | [Paper](https://arxiv.org/abs/2609.18521) · [Data](https://huggingface.co/datasets/cara-ai/VoiceTrace-Bench) |
-| SpeakerMem-R1                               | 2026 | Speaker-labeled personal and group memory                  | [Paper](https://arxiv.org/abs/2609.26780) · [Code](https://github.com/2022hpsk/SpeakerMemR1) · [Project](https://2022hpsk.github.io/SpeakerMemR1/) |
-| VoxPolyMem                                  | 2026 | Multi-party relationship and interaction memory            | [Paper](https://arxiv.org/abs/2609.32522) · [Data](https://huggingface.co/datasets/VoxPolyMem/VoxPolyBench) · [Project](https://voxpolymem.github.io/VoxPolyBench/demo/) |
-| BELIEFMEM                                   | 2026 | Conversational belief revision                             | [Paper](https://aclanthology.org/2026.findings-emnlp.576/) |
-| APEX-MEM                                    | 2026 | Temporal memory graph and conflict resolution              | [Paper](https://aclanthology.org/2026.acl-long.749/) |
-| TSHMem                                      | 2026 | Temporal constraints for memory retrieval                  | [Paper](https://aclanthology.org/2026.emnlp-main.1034/) |
-| Voice Memory for Agentic Speech Recognition | 2026 | Editable memory for speech-recognition correction          | [Paper](https://arxiv.org/abs/2607.26410) · [Model](https://huggingface.co/huckiyang/voice-memory) · [Demo](https://huckiyang.github.io/voice-memory-notebook/) |
-| MemEval                                     | 2026 | Diagnosis of memory extraction, update, retrieval, and use | [Paper](https://aclanthology.org/2026.emnlp-main.1042/) · [Code](https://github.com/vangiecc/MemEval) |
-| UTILMEM                                     | 2026 | Evidence integration in downstream responses               | [Paper](https://arxiv.org/abs/2608.30508) · [Code](https://github.com/peijunallin/UtilMem) · [Data](https://huggingface.co/datasets/KrisQ/utilmem) |
 
 **Retention and Maintenance**
 
@@ -509,6 +434,8 @@ backbone.
 |-------------------------------------------------------------|----------|-----------------|----------------|---------------------------------------------------------------------------------------------------|-----------|
 | [MemoryBank](https://doi.org/10.1609/aaai.v38i17.29946)     | 2024     | AAAI            | Text           | Stores histories, event summaries, and profiles with time-based decay and recall reinforcement.   | [Paper (publication)](https://doi.org/10.1609/aaai.v38i17.29946) · [Paper (preprint)](https://arxiv.org/abs/2305.10250) · [Code](https://github.com/zhongwanjun/MemoryBank-SiliconFriend) |
 | [CarMem](https://aclanthology.org/2025.coling-industry.29/) | 2025     | COLING Industry | Voice (in-car) | Extracts preferences into predefined categories and maintains redundant or contradictory entries. | [Paper](https://aclanthology.org/2025.coling-industry.29/) · [Code](https://github.com/johanneskirmayr/CarMem) |
+| [BELIEFMEM](https://aclanthology.org/2026.findings-emnlp.576/) | 2026 | EMNLP Findings | Text | Revises a history-preserving belief base through explicit update operations; superseded facts remain linked for context-dependent retrieval. | [Paper](https://aclanthology.org/2026.findings-emnlp.576/) |
+| [Voice Memory for Agentic Speech Recognition](https://arxiv.org/abs/2607.26410) | 2026 | arXiv | ASR hypotheses + text memory | A frozen corrector reads editable per-domain memory while a score-gated asynchronous optimizer updates it; no model-weight changes are required. | [Paper](https://arxiv.org/abs/2607.26410) · [Model](https://huggingface.co/huckiyang/voice-memory) · [Demo](https://huckiyang.github.io/voice-memory-notebook/) |
 
 **Consolidation and Organization**
 
@@ -516,6 +443,9 @@ backbone.
 |----------------------------------------------------|----------|-----------|--------------|-------------------------------------------------------------------------------------|-----------|
 | [A-MEM](https://arxiv.org/abs/2502.12110)          | 2025     | NeurIPS   | Text         | Structured notes linked to earlier ones; new information can update existing notes. | [Paper](https://arxiv.org/abs/2502.12110) · [Code](https://github.com/WujiangXu/A-mem) · [Project](https://github.com/WujiangXu/A-mem-sys) |
 | [RMM](https://aclanthology.org/2025.acl-long.413/) | 2025     | ACL       | Text         | Multi-granularity summaries with retrieval refined by answer-attributed evidence.   | [Paper](https://aclanthology.org/2025.acl-long.413/) |
+| [SpeakerMem-R1](https://arxiv.org/abs/2609.26780) | 2026 | arXiv | Text (speaker-labeled dialogue) | Maintains verbatim and structured memory tracks with person / group views, then joins evidence by entity, event, and time. | [Paper](https://arxiv.org/abs/2609.26780) · [Code](https://github.com/2022hpsk/SpeakerMemR1) · [Project](https://2022hpsk.github.io/SpeakerMemR1/) |
+| [VoxPolyMem](https://arxiv.org/abs/2609.32522) | 2026 | arXiv | Speech + text | Combines cross-session speaker identification with interaction memories, facts, and participant profiles; an agent retrieves evidence across memory layers. | [Paper](https://arxiv.org/abs/2609.32522) · [Data](https://huggingface.co/datasets/VoxPolyMem/VoxPolyBench) · [Project](https://voxpolymem.github.io/VoxPolyBench/demo/) |
+| [APEX-MEM](https://aclanthology.org/2026.acl-long.749/) | 2026 | ACL | Text | Organizes temporally grounded events in an append-only property graph and resolves conflicting or evolving information at retrieval time. | [Paper](https://aclanthology.org/2026.acl-long.749/) |
 
 **Real-Time Retrieval and Proactive Use**
 
@@ -525,6 +455,8 @@ backbone.
 | [EgoMem](https://arxiv.org/abs/2509.11914)                      | 2025     | arXiv     | Audio-visual      | User identification and retrieval run alongside dialogue with an asynchronous memory-management process. | [Paper](https://arxiv.org/abs/2509.11914) · [Data](https://huggingface.co/datasets/yqyao/EgoMem-eval) |
 | [MemoryAids](https://doi.org/10.1109/ICASSP55912.2026.11462192) | 2026     | ICASSP    | Voice (live)      | Monitors live conversation to decide when to recall or record, presenting brief visual prompts.          | [Paper](https://doi.org/10.1109/ICASSP55912.2026.11462192) |
 | [VoiceMem](https://arxiv.org/abs/2608.26005)                    | 2026     | arXiv     | Voice (streaming) | Retrieves facts and persona from partial transcripts before the reply is due (134 ms retrieval latency). | [Paper](https://arxiv.org/abs/2608.26005) · [Code](https://github.com/xzf-thu/VoiceMem) · [Model](https://huggingface.co/zhifeixie/VoiceMem_MF_Qwen3_6_35B_A3B_Qlora) · [Data](https://huggingface.co/datasets/zhifeixie/VoiceMem-ChatMem400k) · [Project](https://xzf-thu.github.io/VoiceMem/) |
+| [VoiceTrace](https://arxiv.org/abs/2609.18521) | 2026 | arXiv | Speech + text query | Combines a text query with a reference voice to retrieve who said what; uses embedding retrieval followed by audio–text reranking. | [Paper](https://arxiv.org/abs/2609.18521) · [Data](https://huggingface.co/datasets/cara-ai/VoiceTrace-Bench) |
+| [TSHMem](https://aclanthology.org/2026.emnlp-main.1034/) | 2026 | EMNLP | Text | Combines temporal constraints, hierarchical memory graphs, and semantic retrieval to select evidence valid for the queried time or event. | [Paper](https://aclanthology.org/2026.emnlp-main.1034/) |
 
 **Evaluation of Memory Use**
 
@@ -532,6 +464,8 @@ backbone.
 |------------------------------------------------------------------|----------|--------------|--------------|----------------------------------------------------------------------------------------------------------|-----------|
 | [ContextDialog](https://aclanthology.org/2025.findings-acl.470/) | 2025     | ACL Findings | Voice        | Tests recall and use of earlier spoken turns; models struggle even with retrieval augmentation.          | [Paper](https://aclanthology.org/2025.findings-acl.470/) · [Data](https://huggingface.co/datasets/ContextDialog/ContextDialog) · [Project](https://contextdialog.github.io/) |
 | [LongMemEval](https://arxiv.org/abs/2410.10813)                  | 2025     | ICLR         | Text         | Extraction, multi-session and temporal reasoning, knowledge updates, and abstention over long histories. | [Paper](https://arxiv.org/abs/2410.10813) · [Code](https://github.com/xiaowu0162/LongMemEval) · [Data](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned) |
+| [MemEval](https://aclanthology.org/2026.emnlp-main.1042/) | 2026 | EMNLP | Text | Diagnoses failures across memory extraction, update, retrieval, and utilization rather than reporting only final answer accuracy. | [Paper](https://aclanthology.org/2026.emnlp-main.1042/) · [Code](https://github.com/vangiecc/MemEval) |
+| [UTILMEM](https://arxiv.org/abs/2608.30508) | 2026 | arXiv | Text | Tests integration of distributed or implicit evidence, synthesis across histories, and resistance to misleading retrieved memories over 1,717 instances. | [Paper](https://arxiv.org/abs/2608.30508) · [Code](https://github.com/peijunallin/UtilMem) · [Data](https://huggingface.co/datasets/KrisQ/utilmem) |
 
 ## Datasets & Benchmarks
 
@@ -556,6 +490,8 @@ backbone.
 | [SpokenWOZ](https://arxiv.org/abs/2305.13040)            | 2023     | NeurIPS   | DST; response generation | 249 h      | Speech, text | Transcripts; dialogue states; dialogue acts       | [Paper](https://arxiv.org/abs/2305.13040) · [Code](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/spokenwoz) · [Data](https://huggingface.co/datasets/ssz1111/SpokenWOZ-Train-Audio) · [Project](https://spokenwoz.github.io/) |
 | [SD-Eval](https://arxiv.org/abs/2406.13340)              | 2024     | NeurIPS   | Context-aware responding | 1,061.48 h | Audio, text  | Response text; emotion, accent, age, scene labels | [Paper](https://arxiv.org/abs/2406.13340) · [Code](https://github.com/AmphionTeam/SD-Eval) · [Data](https://huggingface.co/datasets/amphion/SD-Eval) |
 | [StyleTalk](https://aclanthology.org/2024.acl-long.358/) | 2024     | ACL       | Style-aware responding   | 2,967 QA   | Speech, text | Response text; emotion, speed, volume labels      | [Paper](https://aclanthology.org/2024.acl-long.358/) · [Data](https://github.com/DanielLin94144/StyleTalk) |
+| [SLURP](https://aclanthology.org/2020.emnlp-main.588/) | 2020 | EMNLP | Spoken intent and slot understanding | 72,277 recordings; 58 h | Speech, text | Transcripts; scenario, action, and entity labels | [Paper](https://aclanthology.org/2020.emnlp-main.588/) · [Code](https://github.com/pswietojanski/slurp) · [Data](https://github.com/pswietojanski/slurp) |
+| [Speechworthy](https://aclanthology.org/2024.emnlp-main.595/) | 2024 | EMNLP | Listening-based response preference and alignment | 20K preference samples | Speech, text | Listener preferences over paired responses | [Paper](https://aclanthology.org/2024.emnlp-main.595/) · [Code](https://github.com/amazon-science/SpeechworthyLLMs) |
 
 **Evaluation Sets**
 
@@ -568,6 +504,18 @@ backbone.
 | [URO-Bench](https://arxiv.org/abs/2502.17810)           | 2025     | arXiv     | Multi-turn dialogue                      | 510 QA    | Speech, text | Reference responses             | [Paper](https://arxiv.org/abs/2502.17810) · [Code](https://github.com/Ruiqi-Yan/URO-Bench) · [Data](https://huggingface.co/datasets/Honggao/URO-Bench) |
 | [VocalBench](https://arxiv.org/abs/2505.15727)          | 2025     | arXiv     | Multi-turn dialogue                      | 400 QA    | Speech, text | Reference responses             | [Paper](https://arxiv.org/abs/2505.15727) · [Code](https://github.com/SJTU-OmniAgent/VocalBench) · [Data](https://huggingface.co/datasets/VocalNet/VocalBench) |
 | [VoiceAssistant-Eval](https://arxiv.org/abs/2509.22651) | 2025     | arXiv     | Dialogue; roleplay; instructions; safety | 6,905 QA  | Speech, text | Reference responses             | [Paper](https://arxiv.org/abs/2509.22651) · [Code](https://github.com/mathllm/VoiceAssistant-Eval) · [Data](https://huggingface.co/datasets/MathLLMs/VoiceAssistant-Eval) · [Project](https://mathllm.github.io/VoiceAssistantEval/) |
+| [WildSpeech-Bench](https://arxiv.org/abs/2506.21875) | 2025 | arXiv | Open-ended spoken response quality | 1,100 queries | Speech, text | Query-specific checklists; task and speech-phenomenon labels | [Paper](https://arxiv.org/abs/2506.21875) · [Code](https://github.com/Tencent/WildSpeech-Bench) · [Data](https://huggingface.co/datasets/tencent/WildSpeech-Bench) |
+| [MTalk-Bench](https://arxiv.org/abs/2508.18240) | 2025 | arXiv | Multi-turn semantics, paralinguistics, and ambient sound | 568 released audio records | Audio, text | Turn transcripts; task-specific rubrics; pairwise evaluation prompts | [Paper](https://arxiv.org/abs/2508.18240) · [Code](https://github.com/FreedomIntelligence/MTalk-Bench) · [Data](https://huggingface.co/datasets/FreedomIntelligence/MTalk-Bench) · [Project](https://freedomintelligence.github.io/MTalk-Bench/) |
+| [C3](https://aclanthology.org/2025.emnlp-main.1160/) | 2025 | EMNLP | Conversational ambiguity and context-dependent understanding | 1,079 instances | Speech, text | Ambiguity / context categories; reference responses and evaluation criteria | [Paper](https://aclanthology.org/2025.emnlp-main.1160/) · [Data](https://huggingface.co/datasets/ChengqianMa/C3) · [Project](https://step-out.github.io/C3-web/) |
+| [SYAUDIO](https://arxiv.org/abs/2601.23149) | 2026 | arXiv | Sycophancy under misleading spoken feedback | 4,319 questions | Audio, text | Answers; misleading feedback; perception, reasoning, math, and ethics categories | [Paper](https://arxiv.org/abs/2601.23149) · [Code](https://github.com/YokyYao/SYAUDIO) · [Data](https://huggingface.co/datasets/YokyYao/SYAUDIO) |
+| [HumDial-EIBench](https://arxiv.org/abs/2604.11594) | 2026 | arXiv | Emotion tracking, causal reasoning, empathy, and acoustic–semantic conflict | 1,077 samples | Speech, text | Multiple-choice answers; emotional trajectories; empathy and conflict criteria | [Paper](https://arxiv.org/abs/2604.11594) · [Data](https://huggingface.co/datasets/ASLP-lab/HumDial-EIBench) · [Project](https://aslp-lab.github.io/HumDial-Challenge/) |
+| [EchoMind](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5b0f168359c170e6c8d2d7be9a713be4-Abstract-Conference.html) | 2026 | ICLR | Vocal-cue perception and empathetic response generation | 8,220 released audio files; 39 vocal attributes | Speech, text | Shared scripts; vocal attributes; linked understanding, reasoning, and response tasks | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5b0f168359c170e6c8d2d7be9a713be4-Abstract-Conference.html) · [Code](https://github.com/hlt-cuhksz/EchoMind) · [Data](https://huggingface.co/datasets/hlt-cuhksz/EchoMind) · [Project](https://hlt-cuhksz.github.io/EchoMind/) |
+| [StressTest](https://aclanthology.org/2026.findings-acl.64/) | 2026 | ACL Findings | Sentence stress detection and pragmatic reasoning | 218 evaluation samples | Speech, text | Stressed-word indices; intended meanings; answer choices | [Paper](https://aclanthology.org/2026.findings-acl.64/) · [Code](https://github.com/slp-rl/StressTest) · [Data](https://huggingface.co/datasets/slprl/StressTest) · [Model (StresSLM)](https://huggingface.co/slprl/StresSLM) · [Data (Stress-17K raw training)](https://huggingface.co/datasets/slprl/Stress-17K-raw) · [Project](https://pages.cs.huji.ac.il/adiyoss-lab/stresstest/) |
+| [SpeechRole-Eval](https://arxiv.org/abs/2508.02013) | 2025 | arXiv | Role fidelity; interaction quality; expressive speech | 392 test dialogues; 98 roles; 4.2 h | Speech, text | Role profiles; reference voices; dialogue transcripts; evaluation rubrics | [Paper](https://arxiv.org/abs/2508.02013) · [Code](https://github.com/yuhui1038/SpeechRole) · [Data](https://huggingface.co/datasets/yuhui1038/SpeechRole-Eval) |
+| [VStyle](https://arxiv.org/abs/2509.09716) | 2025 | arXiv | Voice-style adaptation from spoken instructions | 1,523 released audio files | Speech, text | Style / role / empathy instructions; style adherence, faithfulness, and naturalness criteria | [Paper](https://arxiv.org/abs/2509.09716) · [Code](https://github.com/alibaba/vstyle) · [Data](https://huggingface.co/datasets/zhanjun/VStyle) · [Project](https://junzhan2000.github.io/VStyle.github.io/) |
+| [InteractionBench](https://arxiv.org/abs/2611.02430) | 2026 | arXiv | Timing, spoken tasks, whisper / volume, and grounding | 221 items per system; 13 scenarios | Speech, text | Expected floor actions; scripted answers; acoustic and groundedness criteria | [Paper](https://arxiv.org/abs/2611.02430) · [Code](https://github.com/avera-labs/InteractionBench) · [Project](https://avera-labs.github.io/InteractionBench/) |
+| [S2S-Arena](https://aclanthology.org/2026.acl-long.1615/) | 2026 | ACL | Semantic and paralinguistic instruction following | 1,243 speech samples; 100+ tasks | Speech, text | Four-level interaction protocol; speech-based pairwise preferences | [Paper](https://aclanthology.org/2026.acl-long.1615/) · [Code](https://github.com/FreedomIntelligence/S2S-Arena) · [Data](https://huggingface.co/datasets/FreedomIntelligence/S2S-Arena) · [Demo](https://huggingface.co/spaces/FreedomIntelligence/S2S-Arena) |
+| [ParaS2SBench](https://proceedings.iclr.cc/paper_files/paper/2026/hash/734b2e77222680728b9ce78c573eae1e-Abstract-Conference.html) | 2026 | ICLR | Paralinguistic-aware response content and speaking style | 2,690 prompts; 3,890 utterances; 7.8 h | Speech, text | Content / style labels; emotion, sarcasm, age, and gender attributes | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/734b2e77222680728b9ce78c573eae1e-Abstract-Conference.html) · [Project](https://paras2sbench.github.io/) |
 
 ### Conversational Control
 
@@ -575,6 +523,19 @@ backbone.
 |------------------------------------------------------------------------|----------|-----------|--------------------------------------------------|--------------------------------|-----------|
 | [UltraEval-Audio (duplex)](https://github.com/OpenBMB/UltraEval-Audio) | 2025     | GitHub    | Turn-taking success; spoken QA                   | Duplex test suite              | [Code](https://github.com/OpenBMB/UltraEval-Audio) |
 | [Full-Duplex-Bench-v2](https://arxiv.org/abs/2510.07838)               | 2026     | ACL       | Turn-taking; correction; entity tracking; safety | Multi-turn, automated examiner | [Paper](https://arxiv.org/abs/2510.07838) · [Code (v2)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v2) · [Demo](https://ericsunkuan.github.io/full-duplex-bench-v2-demo/) |
+| [DuplexAct-Bench](https://arxiv.org/abs/2609.39446) | 2026 | arXiv | Proactive initiation; interruption; yielding; silence; backchanneling | 1,290 English / Chinese streaming trials; timing and content scoring | [Paper](https://arxiv.org/abs/2609.39446) · [Project](https://alitaxky.icu/DuplexAct-Bench/) |
+| [LPS-TC](https://arxiv.org/abs/2608.28630) | 2026 | arXiv | Chunk-level action timing; turn-level interaction quality | WildTurn-based streaming evaluation; five turn-taking and five backchannel styles | [Paper](https://arxiv.org/abs/2608.28630) |
+| [SID-Bench](https://arxiv.org/abs/2603.24144) | 2026 | arXiv | Semantic interruption detection; responsiveness / robustness | Real human dialogue; Average Penalty Time for false alarms and late responses | [Paper](https://arxiv.org/abs/2603.24144) · [Code](https://github.com/xkx-hub/SID-bench) · [Data](https://huggingface.co/datasets/kxxia/SID-bench) |
+| [ECHO](https://arxiv.org/abs/2609.17360) | 2026 | arXiv | Context-sensitive Yield / Keep decisions under overlap | Paired Chinese contexts with identical overlap text; backchannel and off-talk controls | [Paper](https://arxiv.org/abs/2609.17360) · [Data](https://huggingface.co/datasets/shuofeng123/ECHO) |
+| [Full-Duplex-Bench v1.5](https://arxiv.org/abs/2507.23159) | 2025 | arXiv | Overlap handling; stop / response latency; prosodic adaptation | User interruption, backchannel, talking to others, and background speech | [Paper](https://arxiv.org/abs/2507.23159) · [Code (v1.5)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v1_v1.5) |
+| [HumDial](https://arxiv.org/abs/2604.21406) | 2026 | arXiv | Turn-taking; rejection; interruption and overlap handling | HumDial-FDBench; human-recorded dual-channel conversations | [Paper](https://arxiv.org/abs/2604.21406) · [Code](https://github.com/ASLP-lab/HumDial-FDBench) · [Data](https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench) |
+| [MTR-DuplexBench](https://arxiv.org/abs/2511.10262) | 2025 | arXiv | Multi-round timing, response quality, instructions, and safety | Continuous duplex conversations segmented for per-turn evaluation | [Paper](https://arxiv.org/abs/2511.10262) · [Code](https://github.com/ZhangHe0918/MTR-DuplexBench) · [Data](https://huggingface.co/datasets/Jeff0918/MTR-DuplexBench) |
+| [TurnBench](https://arxiv.org/abs/2608.25218) | 2026 | arXiv | End-of-turn and interruption detection | 30 h of triple-annotated dyadic speech across six conversation styles | [Paper](https://arxiv.org/abs/2608.25218) · [Code](https://github.com/SesameAILabs/turnbench) · [Data (turn-benchmark-dev)](https://huggingface.co/datasets/mundo-ai/turn-benchmark-dev) · [Data (turn-benchmark-test)](https://huggingface.co/datasets/mundo-ai/turn-benchmark-test) · [Project](https://turnbench.sesame.com/) |
+| [Talking Turns](https://arxiv.org/abs/2503.01174) | 2025 | arXiv | Understanding, predicting, and performing turn-taking | Switchboard-derived tests and live-user interactions with a turn-taking judge | [Paper](https://arxiv.org/abs/2503.01174) |
+| [Duplex-MPE](https://arxiv.org/abs/2609.31948) | 2026 | arXiv | Addressing; response initiation; silence; stopping | 2,000 multi-party scenarios; paired explicit / implicit requests | [Paper](https://arxiv.org/abs/2609.31948) · [Code](https://github.com/step-out/Duplex-MPE) · [Data](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) · [Project](https://step-out.github.io/Duplex-MPE-Page/) |
+| [MSI-Bench](https://arxiv.org/abs/2609.24812) | 2026 | arXiv | Speaker-scoped memory, instructions, reasoning; unwanted responses | 1,152 English / Chinese multi-speaker scenes; tools and atomic rubrics | [Paper](https://arxiv.org/abs/2609.24812) · [Code](https://github.com/boson-ai/MSI-Bench) · [Data](https://huggingface.co/datasets/M2cha4l1124/MSI-Bench) |
+| [TPI-Bench](https://aclanthology.org/2026.acl-long.1902/) | 2026 | ACL | Third-party interruption handling; speaker discrimination | Deceptive multi-speaker contexts; acoustic cues versus semantic shortcuts | [Paper](https://aclanthology.org/2026.acl-long.1902/) · [Code](https://github.com/pleasedpenguin/tpi-va) · [Data](https://huggingface.co/datasets/PleasedPenguin/tpi-va-corpus) · [Project](https://tpi-va.github.io/) |
+| [ModeratorLM](https://www.isca-archive.org/interspeech_2026/mitra26_interspeech.html) | 2026 | Interspeech | Role-conditioned floor allocation; intervention timing | RolePlayConv and NOTSOFAR-1 multi-party conversations | [Paper](https://www.isca-archive.org/interspeech_2026/mitra26_interspeech.html) |
 
 ### Agentic Interaction and Memory
 
@@ -583,77 +544,25 @@ backbone.
 | [ContextDialog](https://aclanthology.org/2025.findings-acl.470/) | 2025     | ACL Findings | Spoken context recall                        | Multi-turn voice interaction    | [Paper](https://aclanthology.org/2025.findings-acl.470/) · [Data](https://huggingface.co/datasets/ContextDialog/ContextDialog) · [Project](https://contextdialog.github.io/) |
 | [LongMemEval](https://arxiv.org/abs/2410.10813)                  | 2025     | ICLR         | Long-term memory                             | Multi-session text histories    | [Paper](https://arxiv.org/abs/2410.10813) · [Code](https://github.com/xiaowu0162/LongMemEval) · [Data](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned) |
 | [Full-Duplex-Bench-v3](https://arxiv.org/abs/2604.04847)         | 2026     | arXiv        | Multi-step tool use; turn-taking; disfluency | Real human audio, 4 API domains | [Paper](https://arxiv.org/abs/2604.04847) · [Code (v3)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v3) · [Demo](https://daniellin94144.github.io/FDB-v3-demo/) |
-
-#### Conversational Control: Additional Benchmarks
-
-| Work                   | Year | Focus                                                      | Paper                                     | Resources |
-|------------------------|-----:|------------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------|
-| DuplexAct-Bench        | 2026 | Proactive interaction; joint timing and content evaluation | [Paper](https://arxiv.org/abs/2609.39446) | — |
-| LPS-TC                 | 2026 | Chunk-level interaction-action labels                      | [Paper](https://arxiv.org/abs/2608.28630) | — |
-| SID-Bench              | 2026 | Semantic interruption detection                            | [Paper](https://arxiv.org/abs/2603.24144) | [Code](https://github.com/xkx-hub/SID-bench) · [Data](https://huggingface.co/datasets/kxxia/SID-bench) |
-| ECHO                   | 2026 | Yield / Keep decisions under overlap                       | [Paper](https://arxiv.org/abs/2609.17360) | [Data](https://huggingface.co/datasets/shuofeng123/ECHO) |
-| Full-Duplex-Bench v1.5 | 2025 | Overlap handling                                           | [Paper](https://arxiv.org/abs/2507.23159) | [Code (v1.5)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v1_v1.5) |
-| HumDial                | 2026 | Turn-taking, rejection, and interruption behavior          | [Paper](https://arxiv.org/abs/2604.21406) | [Code](https://github.com/ASLP-lab/HumDial-FDBench) · [Data](https://huggingface.co/datasets/ASLP-lab/HumDial-FDBench) |
-| Full-Duplex-Bench v2   | 2025 | Multi-turn interaction and task outcomes                   | [Paper](https://arxiv.org/abs/2510.07838) | [Code (v2)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v2) · [Demo](https://ericsunkuan.github.io/full-duplex-bench-v2-demo/) |
-| MTR-DuplexBench        | 2025 | Multi-round full-duplex dialogue                           | [Paper](https://arxiv.org/abs/2511.10262) | [Code](https://github.com/ZhangHe0918/MTR-DuplexBench) · [Data](https://huggingface.co/datasets/Jeff0918/MTR-DuplexBench) |
-| TurnBench              | 2026 | Turn-taking dynamics and causal detection                  | [Paper](https://arxiv.org/abs/2608.25218) | [Code](https://github.com/SesameAILabs/turnbench) · [Data (turn-benchmark-dev)](https://huggingface.co/datasets/mundo-ai/turn-benchmark-dev) · [Data (turn-benchmark-test)](https://huggingface.co/datasets/mundo-ai/turn-benchmark-test) · [Project](https://turnbench.sesame.com/) |
-| Talking Turns          | 2025 | Turn-taking dynamics in live interaction                   | [Paper](https://arxiv.org/abs/2503.01174) | — |
-| Duplex-MPE             | 2026 | Multi-party addressing and participation                   | [Paper](https://arxiv.org/abs/2609.31948) | [Code](https://github.com/step-out/Duplex-MPE) · [Data](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) · [Project](https://step-out.github.io/Duplex-MPE-Page/) |
-| MSI-Bench              | 2026 | Multi-speaker interference and premature responses         | [Paper](https://arxiv.org/abs/2609.24812) | [Code](https://github.com/boson-ai/MSI-Bench) · [Data](https://huggingface.co/datasets/M2cha4l1124/MSI-Bench) |
-| TPI-Bench              | 2026 | Third-party speech handling                                | [Paper](https://aclanthology.org/2026.acl-long.1902/) | [Code](https://github.com/pleasedpenguin/tpi-va) · [Data](https://huggingface.co/datasets/PleasedPenguin/tpi-va-corpus) · [Project](https://tpi-va.github.io/) |
-| ModeratorLM            | 2026 | Role-conditioned turn allocation                           | [Paper](https://www.isca-archive.org/interspeech_2026/mitra26_interspeech.html) | — |
-
-#### Spoken Response Generation: Additional Benchmarks
-
-| Work                 | Year | Focus                                                  | Paper                                                            | Resources |
-|----------------------|-----:|--------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------------------------|
-| SLURP                | 2020 | Spoken intent and slot understanding                   | [Paper](https://aclanthology.org/2020.emnlp-main.588/) | [Code](https://github.com/pswietojanski/slurp) · [Data](https://github.com/pswietojanski/slurp) |
-| SpokenWOZ            | 2023 | Spoken task-oriented dialogue                          | [Paper](https://arxiv.org/abs/2305.13040) | [Code](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/spokenwoz) · [Data](https://huggingface.co/datasets/ssz1111/SpokenWOZ-Train-Audio) · [Project](https://spokenwoz.github.io/) |
-| VoiceBench           | 2024 | Spoken QA, instruction following, and safety           | [Paper](https://arxiv.org/abs/2410.17196) | [Code](https://github.com/MatthewCYM/VoiceBench) · [Data](https://huggingface.co/datasets/hlt-lab/voicebench) · [Project](https://matthewcym.github.io/VoiceBench/) |
-| WildSpeech-Bench     | 2025 | Open-ended spoken response evaluation                  | [Paper](https://arxiv.org/abs/2506.21875) | [Code](https://github.com/Tencent/WildSpeech-Bench) · [Data](https://huggingface.co/datasets/tencent/WildSpeech-Bench) |
-| Full-Duplex-Bench v3 | 2026 | Disfluency and tool-use evaluation                     | [Paper](https://arxiv.org/abs/2604.04847) | [Code (v3)](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v3) · [Demo](https://daniellin94144.github.io/FDB-v3-demo/) |
-| OpenAudioBench       | 2025 | Spoken QA and reasoning                                | [Paper](https://arxiv.org/abs/2502.17239) | [Code (Baichuan-Audio)](https://github.com/baichuan-inc/Baichuan-Audio) · [Data](https://huggingface.co/datasets/baichuan-inc/OpenAudioBench) |
-| τ-Voice              | 2026 | Real-world voice-agent tasks and proactive behavior    | [Paper](https://arxiv.org/abs/2603.13686) | [Code (tau3 branch)](https://github.com/sierra-research/tau2-bench/tree/dev/tau3) |
-| MTalk-Bench          | 2025 | Multi-turn spoken response quality                     | [Paper](https://arxiv.org/abs/2508.18240) | [Code](https://github.com/FreedomIntelligence/MTalk-Bench) · [Data](https://huggingface.co/datasets/FreedomIntelligence/MTalk-Bench) · [Project](https://freedomintelligence.github.io/MTalk-Bench/) |
-| VocalBench           | 2025 | Vocal conversational abilities                         | [Paper](https://arxiv.org/abs/2505.15727) | [Code](https://github.com/SJTU-OmniAgent/VocalBench) · [Data](https://huggingface.co/datasets/VocalNet/VocalBench) |
-| Speechworthy         | 2024 | Listening-based speech preference                      | [Paper](https://aclanthology.org/2024.emnlp-main.595/) | [Code](https://github.com/amazon-science/SpeechworthyLLMs) |
-| ADU-Bench            | 2024 | Spoken ambiguity understanding                         | [Paper](https://arxiv.org/abs/2412.05167) | [Code](https://github.com/KuofengGao/ADU-Bench) · [Data](https://huggingface.co/datasets/KuofengGao/ADU-Bench) · [Project](https://adu-bench.github.io/) |
-| C3                   | 2025 | Conversational ambiguity and clarification             | [Paper](https://aclanthology.org/2025.emnlp-main.1160/) | [Data](https://huggingface.co/datasets/ChengqianMa/C3) · [Project](https://step-out.github.io/C3-web/) |
-| SYAUDIO              | 2026 | Sycophancy under misleading spoken feedback            | [Paper](https://arxiv.org/abs/2601.23149) | [Code](https://github.com/YokyYao/SYAUDIO) · [Data](https://huggingface.co/datasets/YokyYao/SYAUDIO) |
-| ContextDialog        | 2025 | Spoken conversational-context recall                   | [Paper](https://aclanthology.org/2025.findings-acl.470/) | [Data](https://huggingface.co/datasets/ContextDialog/ContextDialog) · [Project](https://contextdialog.github.io/) |
-| VoxMem               | 2026 | Multi-session spoken memory                            | [Paper](https://arxiv.org/abs/2609.32607) | [Code](https://github.com/swagshaw/voxmem) · [Data](https://huggingface.co/datasets/AudioMemory/voxmembench) · [Project](https://swagshaw.github.io/voxmem/) |
-| SD-Eval              | 2024 | Emotion, accent, age, and acoustic-scene understanding | [Paper](https://arxiv.org/abs/2406.13340) | [Code](https://github.com/AmphionTeam/SD-Eval) · [Data](https://huggingface.co/datasets/amphion/SD-Eval) |
-| HumDial-EIBench      | 2026 | Emotion tracking and empathetic generation             | [Paper](https://arxiv.org/abs/2604.11594) | [Data](https://huggingface.co/datasets/ASLP-lab/HumDial-EIBench) · [Project](https://aslp-lab.github.io/HumDial-Challenge/) |
-| EchoMind             | 2026 | Vocal attributes and socio-affective perception        | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5b0f168359c170e6c8d2d7be9a713be4-Abstract-Conference.html) | [Code](https://github.com/hlt-cuhksz/EchoMind) · [Data](https://huggingface.co/datasets/hlt-cuhksz/EchoMind) · [Project](https://hlt-cuhksz.github.io/EchoMind/) |
-| StressTest           | 2026 | Pragmatic prosody and stress interpretation            | [Paper](https://aclanthology.org/2026.findings-acl.64/) | [Code](https://github.com/slp-rl/StressTest) · [Data](https://huggingface.co/datasets/slprl/StressTest) |
-| SpeechRole-Eval      | 2025 | Role fidelity and expressive speech                    | [Paper](https://arxiv.org/abs/2508.02013) | [Code](https://github.com/yuhui1038/SpeechRole) · [Data](https://huggingface.co/datasets/yuhui1038/SpeechRole-Eval) |
-| VoiceAssistant-Eval  | 2025 | Spoken assistant quality and role consistency          | [Paper](https://arxiv.org/abs/2509.22651) | [Code](https://github.com/mathllm/VoiceAssistant-Eval) · [Data](https://huggingface.co/datasets/MathLLMs/VoiceAssistant-Eval) · [Project](https://mathllm.github.io/VoiceAssistantEval/) |
-| VStyle               | 2025 | Voice-style instruction following                      | [Paper](https://arxiv.org/abs/2509.09716) | [Code](https://github.com/alibaba/vstyle) · [Data](https://huggingface.co/datasets/zhanjun/VStyle) · [Project](https://junzhan2000.github.io/VStyle.github.io/) |
-| InteractionBench     | 2026 | Real-time voice interaction quality                    | [Paper](https://arxiv.org/abs/2611.02430) | [Code](https://github.com/avera-labs/InteractionBench) · [Project](https://avera-labs.github.io/InteractionBench/) |
-| S2S-Arena            | 2026 | Pairwise speech-to-speech evaluation                   | [Paper](https://aclanthology.org/2026.acl-long.1615/) | [Code](https://github.com/FreedomIntelligence/S2S-Arena) · [Data](https://huggingface.co/datasets/FreedomIntelligence/S2S-Arena) · [Demo](https://huggingface.co/spaces/FreedomIntelligence/S2S-Arena) |
-| ParaS2SBench         | 2026 | Paralinguistic speech generation                       | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/734b2e77222680728b9ce78c573eae1e-Abstract-Conference.html) | [Project](https://paras2sbench.github.io/) |
-
-#### Agentic Voice-Agent Benchmarks Covered by the Current Survey
-
-| Benchmark                                  | Year | Scope                                                | Resources |
-|--------------------------------------------|-----:|------------------------------------------------------|-------------------------------------------|
-| Cekura                                     | 2026 | Simulated phone-call voice-agent evaluation          | [Code](https://github.com/cekura-ai/cekura-bench) · [Data](https://huggingface.co/datasets/cekura/s2s-agent-bench) · [Project](https://benchmarks.cekura.ai/speech-to-speech) |
-| Joi-Bench-Task                             | 2026 | Tool execution and spoken result delivery            | [Paper](https://arxiv.org/abs/2611.12118) |
-| DuplexLedger                               | 2026 | Transactional memory in full-duplex agents           | [Paper](https://arxiv.org/abs/2610.27581) · [Code](https://github.com/lyx-researcher/DuplexLedger) · [Data](https://huggingface.co/datasets/dontdef/DuplexLedger) |
-| APEX-Voice                                 | 2026 | Professional workflow completion                     | [Paper](https://arxiv.org/abs/2609.34973) · [Data](https://huggingface.co/datasets/puneetUMD/APEX-Voice) |
-| MIVAS Bench                                | 2026 | Multi-agent voice-agent simulation                   | [Code](https://github.com/bluejay-ai-dev/mivas-bench) · [Data](https://huggingface.co/datasets/bluejay-labs/mivas-bench) |
-| DuplexSpeechBench-IFEval                   | 2026 | Instruction following in full-duplex agents          | [Paper](https://arxiv.org/abs/2609.03423) · [Data](https://huggingface.co/datasets/puneetUMD/DSB-IFEval) · [Project](https://dsb-ifeval.github.io/) |
-| DuplexSpeechBench-Document Grounding       | 2026 | Document grounding and hallucination                 | [Paper](https://arxiv.org/abs/2610.00316) · [Project](https://dsb-dg.github.io/index.html)|
-| Artificial Analysis Speech Agent Arena     | 2026 | Live conversational preference and task success      | [Project](https://artificialanalysis.ai/speech-to-speech/arena) |
-| DuplexWorld                                | 2026 | Application-world task execution                     | [Paper](https://arxiv.org/abs/2608.10716) |
-| VAmoS Bench                                | 2026 | Stateful customer-support calls                      | [Paper](https://arxiv.org/abs/2607.27453) · [Code](https://github.com/veris-ai/riley-agent) |
-| Artificial Analysis Speech-to-Speech Index | 2026 | Speech reasoning and agentic performance             | [Project](https://artificialanalysis.ai/methodology/speech-to-speech-benchmarking) |
-| IHBench                                    | 2026 | Post-interruption recovery in workflows              | [Paper](https://arxiv.org/abs/2606.19595) · [Code](https://github.com/boson-ai/ihbench) · [Data](https://huggingface.co/datasets/bosonai/IHBench) |
-| EVA-Bench                                  | 2026 | Multi-turn audio task accuracy                       | [Paper](https://arxiv.org/abs/2605.13841) · [Code](https://github.com/ServiceNow/eva) · [Data](https://huggingface.co/datasets/ServiceNow-AI/eva-bench) |
-| Audio2Tool                                 | 2026 | Spoken tool calling across device domains            | [Paper](https://www.isca-archive.org/interspeech_2026/pahwa26_interspeech.html) · [Code](https://github.com/audio2tool/Audio2Tool) · [Data](https://huggingface.co/datasets/RVtech/Audio2Tool) · [Project](https://audio2tool.github.io/) |
-| VoiceAgentBench                            | 2025 | Multilingual spoken tool calls and workflows         | [Paper](https://arxiv.org/abs/2510.07978) · [Code](https://github.com/ola-krutrim/VoiceAgentBench) · [Data](https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench) |
-| MMedFD                                     | 2025 | Real-world Chinese clinical dialogue                 | [Paper](https://arxiv.org/abs/2509.19817) · [Code](https://github.com/Kinetics-JOJO/MMedFD) · [Data](https://huggingface.co/datasets/HanselZz/MMedFD) |
-| HealthBench                                | 2025 | Health-related language-model performance and safety | [Paper](https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf) · [Code (simple-evals)](https://github.com/openai/simple-evals) · [Data](https://huggingface.co/datasets/openai/healthbench) · [Project](https://openai.com/zh-Hans-CN/index/healthbench/) |
+| [τ-Voice](https://arxiv.org/abs/2603.13686) | 2026 | arXiv | Grounded task completion; policy compliance; voice interaction | 278 tool-use tasks; simulated multi-turn calls with accents and noise | [Paper](https://arxiv.org/abs/2603.13686) · [Code (tau3 branch)](https://github.com/sierra-research/tau2-bench/tree/dev/tau3) |
+| [VoxMem](https://arxiv.org/abs/2609.32607) | 2026 | arXiv | Multi-session recall; temporal tracking; acoustic memory; refusal | 3,196 instances; 34,743 spoken sessions (177 h); lexical and non-lexical evidence | [Paper](https://arxiv.org/abs/2609.32607) · [Code](https://github.com/swagshaw/voxmem) · [Data](https://huggingface.co/datasets/AudioMemory/voxmembench) · [Project](https://swagshaw.github.io/voxmem/) |
+| [Cekura](https://benchmarks.cekura.ai/speech-to-speech) | 2026 | Project | Voice-agent task success; tool use; response reliability | 82 simulated calls: appointment booking and Medicare workflows | [Code](https://github.com/cekura-ai/cekura-bench) · [Data](https://huggingface.co/datasets/cekura/s2s-agent-bench) · [Project](https://benchmarks.cekura.ai/speech-to-speech) |
+| [Joi-Bench-Task](https://arxiv.org/abs/2611.12118) | 2026 | arXiv | Task execution and spoken result-delivery coordination | Interactive simulation with timed request changes and interruptions | [Paper](https://arxiv.org/abs/2611.12118) |
+| [DuplexLedger](https://arxiv.org/abs/2610.27581) | 2026 | arXiv | Transactional memory writes, updates, ignores, and retention | 1,094 bilingual persistent sessions; 6,564 questions / checks with pre/post states | [Paper](https://arxiv.org/abs/2610.27581) · [Code](https://github.com/lyx-researcher/DuplexLedger) · [Data](https://huggingface.co/datasets/dontdef/DuplexLedger) |
+| [APEX-Voice](https://arxiv.org/abs/2609.34973) | 2026 | arXiv | Professional workflow completion; valid actions and final artifacts | 120 stateful workflows across ten professional work archetypes | [Paper](https://arxiv.org/abs/2609.34973) · [Data](https://huggingface.co/datasets/puneetUMD/APEX-Voice) |
+| [MIVAS Bench](https://github.com/bluejay-ai-dev/mivas-bench) | 2026 | GitHub | Multi-agent handoffs; tool adherence; final-state task success | Industry-specific voice-agent graphs for healthcare, legal services, and customer support | [Code](https://github.com/bluejay-ai-dev/mivas-bench) · [Data](https://huggingface.co/datasets/bluejay-labs/mivas-bench) |
+| [DuplexSpeechBench-IFEval](https://arxiv.org/abs/2609.03423) | 2026 | arXiv | Implicit / explicit instruction following; persona-conditioned floor management | 1,038 cases from 240 conversations; eight roles and five conditioning protocols | [Paper](https://arxiv.org/abs/2609.03423) · [Data](https://huggingface.co/datasets/puneetUMD/DSB-IFEval) · [Project](https://dsb-ifeval.github.io/) |
+| [DuplexSpeechBench-Document Grounding](https://arxiv.org/abs/2610.00316) | 2026 | arXiv | Document grounding; hallucination; retention under context load | 1,636 QA pairs over 50 documents in five professional domains | [Paper](https://arxiv.org/abs/2610.00316) · [Project](https://dsb-dg.github.io/index.html) |
+| [Artificial Analysis Speech Agent Arena](https://artificialanalysis.ai/speech-to-speech/arena) | 2026 | Project | Live conversational preference and task success | Blind live voice comparisons on practical tasks such as booking and ordering | [Project](https://artificialanalysis.ai/speech-to-speech/arena) |
+| [DuplexWorld](https://arxiv.org/abs/2608.10716) | 2026 | arXiv | Application-world task execution; conversation; speech naturalness | 156 scenarios across six worlds and eleven conversation types | [Paper](https://arxiv.org/abs/2608.10716) |
+| [VAmoS Bench](https://arxiv.org/abs/2607.27453) | 2026 | arXiv | End-to-end support-call resolution; safe refusal; correct state changes | 100 credit-card support scenarios; stateful database and five tools | [Paper](https://arxiv.org/abs/2607.27453) · [Code](https://github.com/veris-ai/riley-agent) |
+| [Artificial Analysis Speech-to-Speech Index](https://artificialanalysis.ai/methodology/speech-to-speech-benchmarking) | 2026 | Project | Speech reasoning; agentic performance; preference; task success | Composite index over Big Bench Audio, τ-Voice, arena preference, and task success | [Project](https://artificialanalysis.ai/methodology/speech-to-speech-benchmarking) |
+| [IHBench](https://arxiv.org/abs/2606.19595) | 2026 | arXiv | Post-interruption task recovery and response quality | State-machine workflows in ten enterprise domains; six interruption types | [Paper](https://arxiv.org/abs/2606.19595) · [Code](https://github.com/boson-ai/ihbench) · [Data](https://huggingface.co/datasets/bosonai/IHBench) |
+| [EVA-Bench](https://arxiv.org/abs/2605.13841) | 2026 | arXiv | Multi-turn task accuracy and interaction experience | 213 enterprise scenarios; bot-to-bot audio, accent / noise perturbations, repeated trials | [Paper](https://arxiv.org/abs/2605.13841) · [Code](https://github.com/ServiceNow/eva) · [Data](https://huggingface.co/datasets/ServiceNow-AI/eva-bench) |
+| [Audio2Tool](https://www.isca-archive.org/interspeech_2026/pahwa26_interspeech.html) | 2026 | Interspeech | Spoken tool selection, arguments, and compositional execution | 30,000 queries across smart-car, smart-home, and wearable domains | [Paper](https://www.isca-archive.org/interspeech_2026/pahwa26_interspeech.html) · [Code](https://github.com/audio2tool/Audio2Tool) · [Data](https://huggingface.co/datasets/RVtech/Audio2Tool) · [Project](https://audio2tool.github.io/) |
+| [VoiceAgentBench](https://arxiv.org/abs/2510.07978) | 2025 | arXiv | Tool calls, multi-step workflows, and adversarial robustness | 6,000+ synthetic spoken queries in English and six Indic languages | [Paper](https://arxiv.org/abs/2510.07978) · [Code](https://github.com/ola-krutrim/VoiceAgentBench) · [Data](https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench) |
+| [MMedFD](https://arxiv.org/abs/2509.19817) | 2025 | arXiv | Clinical streaming ASR, speaker attribution, and response quality | 5,805 Chinese clinical sessions; synchronized user / mixed audio with timing and role labels | [Paper](https://arxiv.org/abs/2509.19817) · [Code](https://github.com/Kinetics-JOJO/MMedFD) · [Data](https://huggingface.co/datasets/HanselZz/MMedFD) |
+| [HealthBench](https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf) | 2025 | Technical report | Health-response quality and safety (supporting text benchmark) | 5,000 text conversations; physician-written rubrics; no native speech evaluation | [Paper](https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf) · [Code (simple-evals)](https://github.com/openai/simple-evals) · [Data](https://huggingface.co/datasets/openai/healthbench) · [Project](https://openai.com/zh-Hans-CN/index/healthbench/) |
 
 ### Training Resources
 
@@ -663,9 +572,9 @@ backbone.
 | WildTurn                 | 2026 | Action-annotated stereo conversation | [Paper](https://arxiv.org/abs/2608.28630) | Approx. 2,981 hours, as reported in the survey   |
 | TPI-Train                | 2026 | Third-party interruption             | [Paper](https://aclanthology.org/2026.acl-long.1902/) · [Code](https://github.com/pleasedpenguin/tpi-va) · [Data](https://huggingface.co/datasets/PleasedPenguin/tpi-va-corpus) · [Project](https://tpi-va.github.io/) | Approx. 88K instances                            |
 | When2Speak               | 2026 | Multi-party SPEAK / SILENT decisions | [Paper](https://arxiv.org/abs/2605.05626) · [Data](https://huggingface.co/datasets/duke-trust-lab/When2Speak) | 173K training and 217K total text-only decisions |
-| RolePlayConv             | 2026 | Role-conditioned participation       | [Paper](https://www.isca-archive.org/interspeech_2026/mitra26_interspeech.html) | Large-scale synthetic speech; exact scale TBD    |
+| RolePlayConv | 2026 | Role-conditioned participation | [Paper](https://www.isca-archive.org/interspeech_2026/mitra26_interspeech.html) | Approx. 75K training conversations; ~2 min each; 125 assistant roles |
 | StyleTalk                | 2024 | Style-conditioned spoken QA          | [Paper](https://aclanthology.org/2024.acl-long.358/) · [Data](https://github.com/DanielLin94144/StyleTalk) | 2,967 examples                                   |
-| StressTest               | 2026 | Stress and prosody understanding     | [Paper](https://aclanthology.org/2026.findings-acl.64/) · [Code](https://github.com/slp-rl/StressTest) · [Data](https://huggingface.co/datasets/slprl/StressTest) | Approx. 17K stress pairs                         |
+| StressTest | 2026 | Stress and prosody understanding | [Paper](https://aclanthology.org/2026.findings-acl.64/) · [Code](https://github.com/slp-rl/StressTest) · [Data](https://huggingface.co/datasets/slprl/StressTest) · [Model (StresSLM)](https://huggingface.co/slprl/StresSLM) · [Data (Stress-17K raw training)](https://huggingface.co/datasets/slprl/Stress-17K-raw) · [Project](https://pages.cs.huji.ac.il/adiyoss-lab/stresstest/) | Approx. 17K stress pairs |
 | Speechworthy             | 2024 | Listening preference                 | [Paper](https://aclanthology.org/2024.emnlp-main.595/) · [Code](https://github.com/amazon-science/SpeechworthyLLMs) | Approx. 20K preference pairs                     |
 
 ## Related Surveys
