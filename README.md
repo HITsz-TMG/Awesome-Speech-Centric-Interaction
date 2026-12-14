@@ -2,12 +2,13 @@
 
 <div align="center">
 
-**[Survey Paper](#citation) · [Roadmap](#roadmap) ·
+**[Paper](https://github.com/HITsz-TMG/Awesome-Speech-Centric-Interaction/blob/main/assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs.pdf) · [Roadmap](#roadmap) ·
 [Taxonomy](#taxonomy) · [Datasets & Benchmarks](#datasets--benchmarks)**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Contributions
 Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](#contributing)
+
 
 </div>
 
