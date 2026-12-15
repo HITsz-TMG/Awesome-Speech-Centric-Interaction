@@ -585,7 +585,7 @@ backbone.
 | [WavChat](https://arxiv.org/abs/2411.13577)                         | 2024     | arXiv                 | [Paper](https://arxiv.org/abs/2411.13577) · [Project](https://github.com/jishengpeng/WavChat) |
 | [LALM Evaluation Survey](https://arxiv.org/abs/2505.15957)          | 2025     | arXiv                 | [Paper](https://arxiv.org/abs/2505.15957) · [Project](https://github.com/ckyang1124/LALM-Evaluation-Survey) |
 | [SpeechLM Survey](https://aclanthology.org/2025.acl-long.682/)      | 2025     | ACL                   | [Paper](https://aclanthology.org/2025.acl-long.682/) · [Project](https://github.com/dreamtheater123/Awesome-SpeechLM-Survey) |
-| [Voice Agent Survey](https://aclanthology.org/2025.acl-long.682/)   | 2026     | arXiv                 | [Paper](https://arxiv.org/abs/2611.29465v1) |
+| [Voice Agent Survey](https://arxiv.org/abs/2611.29465v1)            | 2026     | arXiv                 | [Paper](https://arxiv.org/abs/2611.29465v1) |
 
 Please keep each entry under the subsection that matches the survey, and
 describe the work in one factual sentence (no promotional wording).
