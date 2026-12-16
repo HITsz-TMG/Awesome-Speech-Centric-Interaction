@@ -358,6 +358,11 @@ backbone.
 | [NTPP](https://arxiv.org/abs/2506.00975)                  | 2025     | ICML      | Dual-channel token pairs       | Jointly predicts token pairs of both channels to model overlap, backchannel, and pauses.                             | [Paper](https://arxiv.org/abs/2506.00975) · [Code](https://github.com/Chaos96/NTPP) · [Model](https://huggingface.co/aigc-x/NTPP) |
 | [DuplexSLA](https://arxiv.org/abs/2605.20755) | 2026 | arXiv | User audio + assistant audio + action stream (160 ms) | Synchronizes listening, speech generation, planning, and structured tool calls on a shared chunk timeline with native turn control. | [Paper](https://arxiv.org/abs/2605.20755) · [Code](https://github.com/hyzhang24/DuplexSLA) · [Project](https://hyzhang24.github.io/DuplexSLA/) |
 | [MoshiRAG](https://arxiv.org/abs/2604.12928) | 2026 | arXiv | Full-duplex speech streams + asynchronous retrieval | Selectively retrieves external knowledge while conversation continues, grounding factual replies without blocking the duplex interface. | [Paper](https://arxiv.org/abs/2604.12928) · [Code](https://github.com/kyutai-labs/moshi-rag) · [Model](https://huggingface.co/collections/kyutai/moshirag-release) |
+| [Lychee-FD](https://doi.org/10.18653/v1/2026.acl-long.419) | 2026 | ACL | Hierarchical modality separation + semantic channel | Mitigates acoustic–semantic interference in native full-duplex SLMs via deep-layer separation and semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) |
+| [Realtime-Venus](https://arxiv.org/abs/2609.13814) | 2026 | arXiv | Dual-loop multimodal streaming | Coordinates proactive audio–visual full-duplex dialogue with asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2609.13814) |
+| [DuplexOmni](https://arxiv.org/abs/2606.09186) | 2026 | arXiv | Streaming audiovisual + async reasoning | Decouples live listening, seeing, and speaking from asynchronous reasoning and tool execution. | [Paper](https://arxiv.org/abs/2606.09186) |
+| [MultiTalk](https://arxiv.org/abs/2609.36903) | 2026 | arXiv | Multi-party bilingual duplex stream | Scales native full-duplex speech models to long, multi-party English–Chinese conversations with speaker tracking. | [Paper](https://arxiv.org/abs/2609.36903) |
+| [D2](https://arxiv.org/abs/2610.17124) | 2026 | arXiv | Streaming-distilled full-duplex backbone | Converts half-duplex backbones into full-duplex SLMs via decoder-free streaming distillation and dialogue fine-tuning. | [Paper](https://arxiv.org/abs/2610.17124) |
 
 **Flattened Sequences and Chunk-Based Alternation**
 
@@ -421,6 +426,10 @@ backbone.
 | [VoxMind](https://aclanthology.org/2026.acl-long.459/) | 2026 | ACL | Speech → structured reasoning → dynamic tool retrieval | Think-before-Speak planning and an asynchronous retrieval agent decouple toolset size from spoken-response latency. | [Paper](https://aclanthology.org/2026.acl-long.459/) · [Code](https://github.com/MM-Speech/VoxMind) · [Model](https://huggingface.co/leungtianle/VoxMind) · [Data](https://huggingface.co/datasets/leungtianle/AgentChat) |
 | [SpeechGym](https://arxiv.org/abs/2608.26432) | 2026 | arXiv | Audio-native agent ↔ spoken user simulator ↔ tools | Trains spoken tool-use policies end to end with per-turn process rewards in a local audio-native interaction environment. | [Paper](https://arxiv.org/abs/2608.26432) |
 | [Duopra](https://arxiv.org/abs/2611.25773) | 2026 | arXiv | Full-duplex speech model → direct tools or backend-as-tool | Jointly learns conversational control and task execution, including timely invocation and argument revision after spoken corrections. | [Code](https://github.com/cyChen2003/duopra) · [Model](https://huggingface.co/Chechen123/Duopra) · [Project](https://cychen2003.github.io/duopra/) · [Paper](https://arxiv.org/abs/2611.25773) |
+| [Stream RAG](https://arxiv.org/abs/2510.02044) | 2025 | arXiv | Streaming speech prefix → overlapping retrieval | Retrieves external knowledge incrementally from partial speech prefixes while the user is still speaking. | [Paper](https://arxiv.org/abs/2510.02044) |
+| [VoiceChat (NemotronLabs)](https://arxiv.org/abs/2609.21967) | 2026 | arXiv | Full-duplex S2S + dedicated function channel | Open full-duplex speech-to-speech model supporting structured tool calling through a separate function channel. | [Paper](https://arxiv.org/abs/2609.21967) |
+| [Heard Enough to Act](https://arxiv.org/abs/2610.34653) | 2026 | arXiv | Incremental speech → early tool invocation | Learns when accumulated spoken evidence is sufficient to trigger tool calls early without waiting for turn end. | [Paper](https://arxiv.org/abs/2610.34653) |
+| [Spoken Function Calling](https://arxiv.org/abs/2608.05126) | 2026 | arXiv | Raw speech + schema → structured call | Conditions function calling directly on audio and schemas, explicitly marking missing arguments for clarification. | [Paper](https://arxiv.org/abs/2608.05126) |
 
 #### 4.2 Interaction with Agents
 
@@ -661,23 +670,26 @@ backbone.
 Please keep each entry under the subsection that matches the survey, and
 describe the work in one factual sentence (no promotional wording).
 
+## Contributing
 
- <!--
+We actively maintain this repository as a living index for the speech-centric interaction community!
+If you notice a missing paper, open-source model, benchmark, or recent breakthrough (especially in **Full-Duplex SLMs** and **Stage-4 Agentic Speech Interaction**), please open a **Pull Request** or **Issue** with:
+- Title, year, venue/release date, and official links (Paper / Code / Model / Demo)
+- Target subsection matching our taxonomy and a one-sentence factual highlight
+
 ## Citation
 
-If you find this work useful for your research, please cite our survey:
+If you find this survey or repository useful for your research, please consider starring the repo and citing our work:
 
 ```bibtex
-@article{audiointeraction2026survey,
-  title   = {Audio Interaction Survey},  % TODO: final title
-  author  = {TODO},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+@article{liu2026speechcentric,
+  title   = {Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs},
+  author  = {Liu, Zhenyu and Li, Yunxin and Zhao, Longteng and Chen, Taihua and Liu, Zexian and Teng, Qixun and Zhang, Xuanyu and Rong, Yitian and Sun, Zhaokai and Wang, Kuang and others and Hu, Baotian and Li, Haizhou and Zhang, Min},
+  journal = {arXiv preprint},
   year    = {2026}
 }
 ```
 
- --> 
- 
 ## Star History
 
 [![Star History](https://api.star-history.com/svg?repos=HITsz-TMG/Awesome-Speech-Centric-Interaction&type=Date)](https://www.star-history.com/#HITsz-TMG/Awesome-Speech-Centric-Interaction&Date)
