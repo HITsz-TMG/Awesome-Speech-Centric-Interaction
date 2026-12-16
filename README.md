@@ -1,23 +1,88 @@
-# Speech-Centric Interaction
-
 <div align="center">
 
-**Paper:** [Preview (10 pages)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs-Preview.pdf) · [Full PDF (58 pages)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs.pdf)
+# 🎙️ Awesome Speech-Centric Interaction
 
+### *Towards Co-Perception, Co-Thinking, and Coordination in Speech Language Models*
+
+**From Talking Models to Real-Time Action, Multi-Agent Collaboration, and Embodied Interaction**
+
+[![Full Survey (58 Pages)](https://img.shields.io/badge/Survey-58_Pages_Full_PDF-b31b1b.svg)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs.pdf)
+[![Preview (10 Pages)](https://img.shields.io/badge/Preview-10_Pages_PDF-orange.svg)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs-Preview.pdf)
+[![Papers](https://img.shields.io/badge/Curated_Works-267+_Papers-blue.svg)](#taxonomy)
+[![Benchmarks](https://img.shields.io/badge/Voice_Agent_Benchmarks-20+_Suites-purple.svg)](#agentic-interaction-and-memory)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](#contributing)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](#contributing)
 
+[🔥 Frontier Radar](#-frontier-radar-late-2026-wave) · [🧭 Our Vision](#-our-vision) · [🗺️ Roadmap](#roadmap) · [📚 Taxonomy](#taxonomy) · [📊 Benchmarks](#datasets--benchmarks) · [🤝 Contribute](#contributing)
 
 </div>
 
-## Our Vision
+> [!IMPORTANT]
+> **🔥 Riding the wave of real-time voice-to-action & live computer-use agents (e.g., OpenAI Skydive, Gemini-Live, Interaction Models)?**
+> Speech AI is crossing the inflection point from *"conversing naturally"* to **"listening, seeing, thinking, speaking, and acting concurrently on a shared timeline."**
+>
+> Jump straight to the hottest sections:
+> - **[⚡ Frontier Radar](#-frontier-radar-late-2026-wave)** — Curated snapshot of the latest breakthroughs in live computer-use, full-duplex agents, and frontend–backend delegation.
+> - **[🤖 Stage 4: Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Coordination, Robotic Embodiment, and Lifelong Memory.
+> - **[📊 2025–2026 Voice Agent Benchmarks](#agentic-interaction-and-memory)** — 20+ latest evaluation suites (Full-Duplex-Bench v3, Joi-Bench-Task, APEX-Voice, DuplexLedger, τ-Voice, etc.).
+> - 🚀 **Coming Soon:** An open-source real-time full-duplex voice-to-action prototype aligned with our Stage-4 vision is on the way — **Star / Watch** this repo for updates!
 
-**Towards Co-Perception, Co-Thinking, and Coordination.** We envision conversational intelligence that supports real-time shared perception, in-depth dialogue, and close collaboration between humans and AI systems. Speech-centric interaction connects ongoing conversation, task execution, and embodied action.
+---
 
-## About
+## 📦 What's Inside at a Glance
 
-This repository accompanies *Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs*. The collection covers papers, models, methods, components, frameworks, datasets, benchmarks, and other relevant resources. We aim to include all works covered by the survey and continuously add relevant new work.
+Accompanying our **58-page comprehensive review** (co-authored by **30+ researchers across 7 academic & industrial institutions**, synthesizing **267 references**), this repository is a living map of speech-centric interaction:
 
+| Pillar | What You'll Find | Jump To |
+| :--- | :--- | :--- |
+| **🗺️ 4-Stage Evolution Roadmap** | Traces the field from *Speech Components* → *Half-Duplex SLMs* → *Full-Duplex SLMs* → *Agentic Speech Interaction*. | [Roadmap](#roadmap) |
+| **🔬 Internalization Taxonomy** | Organizes half-duplex & full-duplex architectures by how deeply response generation and conversational control are internalized into the backbone. | [Taxonomy](#taxonomy) |
+| **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
+| **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
+
+---
+
+## 🔥 Frontier Radar (Late 2026 Wave)
+
+*A curated highlight reel of landmark industry systems and open-source flagships driving the shift from **Full-Duplex Dialogue (Stage 3)** to **Agentic Speech Interaction (Stage 4)**. (Full categorized taxonomy & 267+ papers below.)*
+
+| Date | Work | Org | Paradigm | Why It Matters | Links |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **2026.12** | **OpenAI Skydive** | OpenAI | Live Vision–Voice–Action | Streams live desktop video and raw audio directly into real-time OS computer-use actions with on-screen annotations and mid-task spoken redirection. | [Announcement](https://openai.com/index/meet-skydive/) |
+| **2026.11** | **Sage-Interaction** | InternLM | Omni Full-Duplex + Delegation | Open-source 9B audio–visual full-duplex model with proactive streaming video understanding and asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
+| **2026.11** | **MOSS-Live** | OpenMOSS | Real-Time Omni + Tool Coordination | Open full-duplex audio–visual interaction system supporting live camera/screen input, selective attention, and background tool execution via a shared coordination layer. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
+| **2026.09** | **Realtime-Venus** | Ant Group | Dual-Loop Audio–Visual Delegation | Open-weight 9B audio–visual full-duplex system coordinating proactive conversation with asynchronous background reasoning and tool use. | [Paper](https://arxiv.org/abs/2609.13814) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
+| **2026.09** | **Qwen-Audio-Agent** | Alibaba Qwen | Frontend–Backend Voice Agent | Separates speech interruption from task cancellation and execution completion from result delivery across direct tools and delegated backends. | [Paper](https://arxiv.org/abs/2609.25195) · [Code](https://github.com/QwenAudio/qwen-audio-agent) |
+| **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel Think–Speak–Act | Combines private reasoning with concurrent spoken delivery to support real-time task updates, turn-taking, and asynchronous tool execution. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
+| **2026.07** | **Lychee-FD** *(ACL'26 Outstanding paper)* | Lychee Team | Native Full-Duplex SLM | Resolves acoustic–semantic interference via hierarchical modality separation and a dedicated semantic alignment channel. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Project](https://github.com/HITsz-TMG/Lychee-FD)  |
+| **2026.05** | **Interaction Models** | Thinking Machines | Real-Time Frontend → Background Model | Defines the scalable frontend–backend delegation paradigm where a fast multimodal model offloads deep reasoning and tool workflows to a background model. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
+| **2026** | **GPT-Live / Gemini 3.8 Live** | OpenAI / Google | Frontier Native Live + Async Tools | Flagship native multimodal live systems pairing low-latency speech interaction with non-blocking tool delegation and extended reasoning. | [GPT-Live](https://openai.com/index/introducing-gpt-live/) · [Gemini Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/) |
+| **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Native Omni-Modal Full-Duplex | Representative open-source omni-modal full-duplex foundation model synchronizing live audio–visual streams with playback-aligned interleaving (TAIL). | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
+
+> 💡 *Building a new Full-Duplex SLM, Live Computer-Use Agent, or Voice Agent Benchmark? [Open a PR or Issue](#contributing) to get featured on the Frontier Radar!*
+
+---
+
+## 🧭 Our Vision
+
+### Towards Co-Perception, Co-Thinking, and Coordination
+
+We envision next-generation conversational intelligence where humans and AI do not merely take turns exchanging text prompts, but collaborate continuously on a shared timeline:
+
+* **👁️ Co-Perception:** Humans and AI jointly perceive and interpret a shared, continuously evolving environment (audio, screen, vision, and tool state) in real time, grounding dialogue in what is happening *right now*.
+* **🧠 Co-Thinking:** Rather than requiring fully specified prompts upfront, interaction starts from tentative goals and incomplete problem formulations—aligning intent, exchanging perspectives, and iteratively refining ideas through natural back-and-forth dialogue.
+* **🤝 Coordination:** Dialogue continues *alongside* execution. Through rational division of labor between fast interaction intelligence and capable execution backends, humans can delegate, steer, interrupt, and revise complex digital or physical tasks without breaking conversational flow.
+
+### Why Speech-Centric Interaction Is Fundamentally Different
+
+Speech is not simply "text with an ASR/TTS wrapper." Three intrinsic properties of spoken interaction define the core scientific challenges covered in this repository:
+
+1. **Nativeness & Richness (Beyond the Text Bottleneck):** Speech is humanity's most natural, spontaneous, and accessible interface for ongoing activities. Beyond words, raw audio carries paralinguistic cues—emotion, prosody, hesitation, emphasis, and speaker identity—and allows users to express evolving, half-formed intentions that text transcripts flatten or lose.
+2. **Real-Time Concurrency (Shared Timeline Dynamics):** Spoken interaction unfolds continuously in changing contexts where incoming user speech, visual changes, and backend tool feedback arrive asynchronously. Systems cannot freeze the world to think; they must continuously decide *whether, when, and with whom* to listen, speak, yield, backchannel, or intervene—balancing sub-second responsiveness with deep reasoning.
+3. **Irreversibility (Why Delivery & Execution Cannot Be Silently Undone):** Unlike a text draft that can be silently edited or regenerated before the user reads it, **spoken output and early actions are irreversible once committed**. Audio already played to the user stays in their mind, demanding playback-aligned context tracking and explicit *conversational repair* after interruptions; similarly, prematurely triggered tool calls or physical actions create real-world side effects, making **Speech-Grounded Task Revisability**—revising, canceling, and reconciling in-flight tasks and memory as intent shifts—the defining frontier of Agentic Speech Interaction.
+
+ <!--
+ 
 ## Contents
 
 - [Roadmap](#roadmap)
@@ -34,6 +99,8 @@ This repository accompanies *Towards Co-Perception, Co-Thinking, and Coordinatio
 - [Related Surveys](#related-surveys)
 - [Contributing](#contributing)
 - [Citation](#citation)
+
+-->
 
 ## Roadmap
 
