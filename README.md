@@ -22,7 +22,7 @@
 >
 > - **[⚡ Frontier Radar & Icon Map](#-frontier-radar-late-2026-wave)** — Visual landscape of the Dec 2026 full-duplex interaction wave.
 > - **[🛠️ Open-Source Voice-to-Desktop Ecosystem](#-open-source-full-duplex-flagships--skydive-ecosystem)** — Tracking open-source Skydive project.
-> - **[🤖 Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Delegation, Robotic Embodiment, and Lifelong Memory.
+> - **[🤖 Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Delegation, Robotic Embodiment, and Memory.
 > - 🏆 **From Our Team:** Explore our native full-duplex SLM **[Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD)** *(ACL'26 Outstanding Paper)*
 
 ## 🔥 Frontier Radar (Late 2026 Wave)
