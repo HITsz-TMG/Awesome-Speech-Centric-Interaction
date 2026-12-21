@@ -458,6 +458,7 @@ backbone.
 | [Spacedive](https://github.com/abuzar0013/spacedive) | 2026 | GitHub (MIT) | Native Swift + Gemini Live API + AX/OCR → macOS tools | macOS voice computer-use agent built natively around Gemini Live for real-time spoken feedback alongside OS clicking and typing. | [Code](https://github.com/abuzar0013/spacedive) |
 | [Opendive](https://github.com/BOT-HARI-01/opendive) | 2026 | GitHub (MIT) | Electron + Gemini Live / local Whisper + XDG Portal → OS | Open-source voice-and-screen desktop agent validated natively on Linux GNOME Wayland with experimental macOS and Windows builds. | [Code](https://github.com/BOT-HARI-01/opendive) |
 | [NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 2026 | GitHub | Dual off-the-shelf VLM perception–action loop (~900 LoC) | Minimal training-free reference implementation driving desktop, web, or robotic control loops for macOS and Linux. | [Code](https://github.com/TianyuCodings/NanoSkydive) |
+| [Kalino](https://github.com/anycua/kalino) | 2026 | GitHub (Apache-2.0) | Speech → local ASR → transcript + screenshot → visual planner → mouse and keyboard | Uses partial transcripts to plan desktop actions while the user is still speaking. | [Code](https://github.com/anycua/kalino) · [Docs](https://heykalino.com/docs/) |
 
 **Native Omni Tool Use and Runtime Coordination**
 
