@@ -4,60 +4,126 @@
 
 ### *Towards Co-Perception, Co-Thinking, and Coordination in Speech Language Models*
 
-**From Talking Models to Real-Time Action, Multi-Agent Collaboration, and Embodied Interaction**
+**From Spoken Language Models to Real-Time Interaction, Multi-Agent Collaboration, and Embodied Interaction**
 
-[![Full Survey (58 Pages)](https://img.shields.io/badge/Survey-58_Pages_Full_PDF-b31b1b.svg)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs.pdf)
-[![Preview (10 Pages)](https://img.shields.io/badge/Preview-10_Pages_PDF-orange.svg)](assets/Towards_Co_Perception__Co_Thinking__and_Coordination___A_Review_of_Speech_Centric_Interaction_in_SLMs-Preview.pdf)
-[![Papers](https://img.shields.io/badge/Curated_Works-267+_Papers-blue.svg)](#taxonomy)
+[![Papers](https://img.shields.io/badge/Survey-58_Pages-b31b1b.svg)](https://www.researchgate.net/publication/419392679_Towards_Co-Perception_Co-Thinking_and_Coordination_A_Review_of_Speech-Centric_Interaction_in_SLMs)
+[![Taxonomy](https://img.shields.io/badge/Curated_Works-267+_Papers-blue.svg)](#taxonomy)
 [![Benchmarks](https://img.shields.io/badge/Voice_Agent_Benchmarks-20+_Suites-purple.svg)](#agentic-interaction-and-memory)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](#contributing)
 
-[🔥 Frontier Radar](#-frontier-radar-late-2026-wave) · [🧭 Our Vision](#-our-vision) · [🗺️ Roadmap](#roadmap) · [📚 Taxonomy](#taxonomy) · [📊 Benchmarks](#datasets--benchmarks) · [🤝 Contribute](#contributing)
+[🔥 Frontier Radar](#-frontier-radar-late-2026-wave) · [🧭 Our Vision](#-our-vision) · [🗺️ Paper](https://www.researchgate.net/publication/419392679_Towards_Co-Perception_Co-Thinking_and_Coordination_A_Review_of_Speech-Centric_Interaction_in_SLMs) · [🤝 Contribute](#contributing)
 
 </div>
 
 > [!IMPORTANT]
-> **🔥 Riding the wave of real-time voice-to-action & live computer-use agents (e.g., OpenAI Skydive, Gemini-Live, Interaction Models)?**
-> Speech AI is crossing the inflection point from *"conversing naturally"* to **"listening, seeing, thinking, speaking, and acting concurrently on a shared timeline."**
+> **🔥 Tracking the Dec 2026 Full-Duplex Inflection Wave (`OpenAI Skydive`, `GPT-Live-1.2`, `Gemini Live Duplex 1`, `Inkling Interaction`, `Meta Muse Realtime`)?**
+> Speech AI is crossing the inflection point from conversing naturally to **listening, seeing, thinking, speaking, and acting concurrently on a shared timeline.**
 >
-> Jump straight to the hottest sections:
-> - **[⚡ Frontier Radar](#-frontier-radar-late-2026-wave)** — Curated snapshot of the latest breakthroughs in live computer-use, full-duplex agents, and frontend–backend delegation.
-> - **[🤖 Stage 4: Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Coordination, Robotic Embodiment, and Lifelong Memory.
-> - **[📊 2025–2026 Voice Agent Benchmarks](#agentic-interaction-and-memory)** — 20+ latest evaluation suites (Full-Duplex-Bench v3, Joi-Bench-Task, APEX-Voice, DuplexLedger, τ-Voice, etc.).
-> - 🚀 **Coming Soon:** An open-source real-time full-duplex voice-to-action prototype aligned with our Stage-4 vision is on the way — **Star / Watch** this repo for updates!
-
----
-
-## 📦 What's Inside at a Glance
-
-Accompanying our **58-page comprehensive review** (co-authored by **30+ researchers across 7 academic & industrial institutions**, synthesizing **267 references**), this repository is a living map of speech-centric interaction:
-
-| Pillar | What You'll Find | Jump To |
-| :--- | :--- | :--- |
-| **🗺️ 4-Stage Evolution Roadmap** | Traces the field from *Speech Components* → *Half-Duplex SLMs* → *Full-Duplex SLMs* → *Agentic Speech Interaction*. | [Roadmap](#roadmap) |
-| **🔬 Internalization Taxonomy** | Organizes half-duplex & full-duplex architectures by how deeply response generation and conversational control are internalized into the backbone. | [Taxonomy](#taxonomy) |
-| **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
-| **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
-
----
+> - **[⚡ Frontier Radar & Icon Map](#-frontier-radar-late-2026-wave)** — Visual landscape of the Dec 2026 full-duplex interaction wave.
+> - **[🛠️ Open-Source Voice-to-Desktop Ecosystem](#-open-source-full-duplex-flagships--skydive-ecosystem)** — Tracking open-source Skydive project.
+> - **[🤖 Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Delegation, Robotic Embodiment, and Lifelong Memory.
+> - 🏆 **From Our Team:** Explore our native full-duplex SLM **[Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD)** *(ACL'26 Outstanding Paper)*
 
 ## 🔥 Frontier Radar (Late 2026 Wave)
 
-*A curated highlight reel of landmark industry systems and open-source flagships driving the shift from **Full-Duplex Dialogue (Stage 3)** to **Agentic Speech Interaction (Stage 4)**. (Full categorized taxonomy & 267+ papers below.)*
+### 🏆 Industry Frontier & Real-Time Omni Models
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://openai.com/index/meet-skydive/"><img src="assets/logos/openai_skydive.png" width="44" height="44" alt="OpenAI Skydive"/><br/><b>Skydive</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://openai.com/index/introducing-gpt-live-1-2/"><img src="assets/logos/openai.png" width="44" height="44" alt="GPT-Live-1.2"/><br/><b>GPT-Live-1.2</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"><img src="assets/logos/gemini.png" width="44" height="44" alt="Gemini Live Duplex 1"/><br/><b>Gemini Duplex 1</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://thinkingmachines.ai/news/inkling-interaction/"><img src="assets/logos/thinking_machines.png" width="44" height="44" alt="Inkling Interaction"/><br/><b>Inkling</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://research.meta.ai/blog/muse-realtime-voice"><img src="assets/logos/meta.png" width="44" height="44" alt="Muse Realtime Voice"/><br/><b>Muse Realtime</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://www.boson.ai/blog/higgs-realtime-duplex"><img src="assets/logos/boson.png" width="44" height="44" alt="Higgs Realtime Duplex"/><br/><b>Higgs Duplex</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live"><img src="assets/logos/qwen.png" width="44" height="44" alt="Qwen-Audio-3.1-Live"/><br/><b>Qwen3.1-Live</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/OpenMOSS/MOSS-Live"><img src="assets/logos/openmoss.png" width="44" height="44" alt="MOSS-Live"/><br/><b>MOSS-Live</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://stepaudiollm.github.io/step-audio-3-realtime/"><img src="assets/logos/stepfun.png" width="44" height="44" alt="StepAudio 3 Realtime"/><br/><b>StepAudio 3 RT</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://thinkingmachines.ai/blog/interaction-models/"><img src="assets/logos/thinking_machines.png" width="44" height="44" alt="Interaction Models"/><br/><b>Interaction</b></a>
+    </td>
+  </tr>
+</table>
+
+### 🔓 Open-Source Full-Duplex Flagships & Skydive Ecosystem
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/HITsz-TMG/Lychee-FD"><img src="assets/logos/lychee_fd.png" width="44" height="44" alt="Lychee-FD"/><br/><b>Lychee-FD ⭐</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/AmphionTeam/AmphionLive"><img src="assets/logos/amphion.png" width="44" height="44" alt="AmphionLive"/><br/><b>AmphionLive</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/OpenBMB/MiniCPM-V"><img src="assets/logos/openbmb.png" width="44" height="44" alt="MiniCPM-o 4.5"/><br/><b>MiniCPM-o 4.5</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/InternLM/Sage-Interaction"><img src="assets/logos/internlm.png" width="44" height="44" alt="Sage-Interaction"/><br/><b>Sage-Interaction</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/adventists-ai/sophon-realtime"><img src="assets/logos/sophon.png" width="44" height="44" alt="Sophon-Realtime v2"/><br/><b>Sophon-RT v2</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://huggingface.co/inclusionAI/Realtime-Venus"><img src="assets/logos/ant.png" width="44" height="44" alt="Realtime-Venus"/><br/><b>Realtime-Venus</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/walidboulanouar/freefall"><img src="assets/logos/freefall.png" width="44" height="44" alt="Freefall"/><br/><b>Freefall</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/saadkamal/opensky"><img src="assets/logos/opensky.png" width="44" height="44" alt="Opensky"/><br/><b>Opensky</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="https://github.com/BOT-HARI-01/opendive"><img src="assets/logos/opendive.png" width="44" height="44" alt="OpenDive"/><br/><b>OpenDive</b></a>
+    </td>
+    <td align="center" valign="middle" width="180" height="100">
+      <a href="#live-voice-to-desktop--computer-use-agents"><img src="assets/logos/more_oss.png" width="44" height="44" alt="More Open-Source Skydive"/><br/><b>+6 OSS Clones</b></a>
+    </td>
+  </tr>
+</table>
+
+### 🗺️ Highlight Project List
 
 | Date | Work | Org | Paradigm | Why It Matters | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **2026.12** | **OpenAI Skydive** | OpenAI | Live Vision–Voice–Action | Streams live desktop video and raw audio directly into real-time OS computer-use actions with on-screen annotations and mid-task spoken redirection. | [Announcement](https://openai.com/index/meet-skydive/) |
-| **2026.11** | **Sage-Interaction** | InternLM | Omni Full-Duplex + Delegation | Open-source 9B audio–visual full-duplex model with proactive streaming video understanding and asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
-| **2026.11** | **MOSS-Live** | OpenMOSS | Real-Time Omni + Tool Coordination | Open full-duplex audio–visual interaction system supporting live camera/screen input, selective attention, and background tool execution via a shared coordination layer. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
-| **2026.09** | **Realtime-Venus** | Ant Group | Dual-Loop Audio–Visual Delegation | Open-weight 9B audio–visual full-duplex system coordinating proactive conversation with asynchronous background reasoning and tool use. | [Paper](https://arxiv.org/abs/2609.13814) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
-| **2026.09** | **Qwen-Audio-Agent** | Alibaba Qwen | Frontend–Backend Voice Agent | Separates speech interruption from task cancellation and execution completion from result delivery across direct tools and delegated backends. | [Paper](https://arxiv.org/abs/2609.25195) · [Code](https://github.com/QwenAudio/qwen-audio-agent) |
-| **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel Think–Speak–Act | Combines private reasoning with concurrent spoken delivery to support real-time task updates, turn-taking, and asynchronous tool execution. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
-| **2026.07** | **Lychee-FD** *(ACL'26 Outstanding paper)* | Lychee Team | Native Full-Duplex SLM | Resolves acoustic–semantic interference via hierarchical modality separation and a dedicated semantic alignment channel. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Project](https://github.com/HITsz-TMG/Lychee-FD)  |
-| **2026.05** | **Interaction Models** | Thinking Machines | Real-Time Frontend → Background Model | Defines the scalable frontend–backend delegation paradigm where a fast multimodal model offloads deep reasoning and tool workflows to a background model. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
-| **2026** | **GPT-Live / Gemini 3.8 Live** | OpenAI / Google | Frontier Native Live + Async Tools | Flagship native multimodal live systems pairing low-latency speech interaction with non-blocking tool delegation and extended reasoning. | [GPT-Live](https://openai.com/index/introducing-gpt-live/) · [Gemini Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/) |
-| **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Native Omni-Modal Full-Duplex | Representative open-source omni-modal full-duplex foundation model synchronizing live audio–visual streams with playback-aligned interleaving (TAIL). | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
+| **2026.12.18** | **GPT-Live-1.2** | OpenAI | Full-Duplex Audio–Video | Native duplex camera/screen + `speech_eagerness`. | [Announcement](https://openai.com/index/introducing-gpt-live-1-2/) |
+| **2026.12.17** | **Inkling Interaction** | Thinking Machines | Real-Time Omni + Forked Agents | 410B MoE omni with parallel forked agents. | [Announcement](https://thinkingmachines.ai/news/inkling-interaction/) · [Playground](https://playground.thinkingmachines.ai/) |
+| **2026.12.17** | **Muse Realtime Voice** | Meta | Agentic S2S + Async Delegation | Fast-thinking S2S with async agent delegation. | [Research](https://research.meta.ai/blog/muse-realtime-voice) · [Dev Blog](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice) |
+| **2026.12.16** | **Gemini Live 1 & Duplex 1** | Google DeepMind | Native Full-Duplex AV + Live API | Google's first native audiovisual full-duplex model. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · [Model Card](https://deepmind.google/models/model-cards/gemini-live-duplex-1/) |
+| **2026.12.14** | **OpenAI Skydive** | OpenAI | Live Vision–Voice–Action (OS) | Live desktop video + voice OS control. | [Announcement](https://openai.com/index/meet-skydive/) |
+| **2026.12** | **AmphionLive** | AmphionTeam | Open Full-Duplex Voice Agent | Open 80 ms duplex + macOS/CLI control. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) |
+| **2026.11** | **Qwen-Audio-3.1-Live** | Alibaba Qwen | Hosted Full-Duplex + Delegation | Pause-free duplex frontend with async backends. | [Docs](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) |
+| **2026.11** | **Higgs Realtime Duplex** | Boson AI | 45B MoE Omni + Live Avatar | 45B MoE omni duplex with live avatar. | [Blog](https://www.boson.ai/blog/higgs-realtime-duplex) · [API](https://www.boson.ai/higgs-realtime) |
+| **2026.11** | **Sage-Interaction** | InternLM | Omni Full-Duplex + Delegation | Open 9B audiovisual duplex + async tasks. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
+| **2026.11** | **MOSS-Live** | OpenMOSS | Real-Time Omni + Tool Coordination | Open audiovisual duplex with tool coordination. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
+| **2026.09** | **Realtime-Venus** | Ant Group & THU | Dual-Loop Audio–Visual Delegation | Open 9B dual-loop audiovisual async delegation. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
+| **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel Think–Speak–Act | Parallel private thinking, speaking, and tools. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
+| **2026.07** | **Lychee-FD** | HITsz-TMG | Native Full-Duplex SLM | Hierarchical modality separation + semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
+| **2026.05** | **Interaction Models** | Thinking Machines | Real-Time Frontend → Backend | Foundational frontend–backend delegation paradigm. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
+| **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Native Omni-Modal Full-Duplex | Open omni duplex with playback-aligned TAIL. | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
 
 > 💡 *Building a new Full-Duplex SLM, Live Computer-Use Agent, or Voice Agent Benchmark? [Open a PR or Issue](#contributing) to get featured on the Frontier Radar!*
 
@@ -81,26 +147,33 @@ Speech is not simply "text with an ASR/TTS wrapper." Three intrinsic properties 
 2. **Real-Time Concurrency (Shared Timeline Dynamics):** Spoken interaction unfolds continuously in changing contexts where incoming user speech, visual changes, and backend tool feedback arrive asynchronously. Systems cannot freeze the world to think; they must continuously decide *whether, when, and with whom* to listen, speak, yield, backchannel, or intervene—balancing sub-second responsiveness with deep reasoning.
 3. **Irreversibility (Why Delivery & Execution Cannot Be Silently Undone):** Unlike a text draft that can be silently edited or regenerated before the user reads it, **spoken output and early actions are irreversible once committed**. Audio already played to the user stays in their mind, demanding playback-aligned context tracking and explicit *conversational repair* after interruptions; similarly, prematurely triggered tool calls or physical actions create real-world side effects, making **Speech-Grounded Task Revisability**—revising, canceling, and reconciling in-flight tasks and memory as intent shifts—the defining frontier of Agentic Speech Interaction.
 
- <!--
- 
-## Contents
 
-- [Roadmap](#roadmap)
-- [Taxonomy](#taxonomy)
-  - [1. Speech Components](#1-speech-components)
-  - [2. Half-Duplex SLMs](#2-half-duplex-slms)
-  - [3. Full-Duplex SLMs](#3-full-duplex-slms)
-  - [4. Agentic Speech Interaction](#4-agentic-speech-interaction)
-- [Datasets & Benchmarks](#datasets--benchmarks)
-  - [Conversational Control](#conversational-control)
-  - [Spoken Response Generation](#spoken-response-generation)
-  - [Agentic Interaction and Memory](#agentic-interaction-and-memory)
-  - [Training Resources](#training-resources)
-- [Related Surveys](#related-surveys)
-- [Contributing](#contributing)
-- [Citation](#citation)
+## 📦 What's Inside at a Glance
 
--->
+Accompanying our **58-page comprehensive review** (co-authored by **30+ researchers across 7 academic & industrial institutions**, synthesizing **267 references**), this repository is a living map of speech-centric interaction:
+
+| Pillar | What You'll Find | Jump To |
+| :--- | :--- | :--- |
+| **🗺️ 4-Stage Evolution Roadmap** | Traces the field from *Speech Components* → *Half-Duplex SLMs* → *Full-Duplex SLMs* → *Agentic Speech Interaction*. | [Roadmap](#roadmap) |
+| **🔬 Internalization Taxonomy** | Organizes half-duplex & full-duplex architectures by how deeply response generation and conversational control are internalized into the backbone. | [Taxonomy](#taxonomy) |
+| **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
+| **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
+
+---
+
+## 📦 What's Inside at a Glance
+
+Accompanying our **58-page comprehensive review** (co-authored by **30+ researchers across 7 academic & industrial institutions**, synthesizing **267 survey references** + a continuously updated frontier index), this repository maps the full landscape of speech-centric interaction:
+
+| Pillar | What You'll Find | Jump To |
+| :--- | :--- | :--- |
+| **🗺️ 4-Stage Evolution Roadmap** | Traces the field from *Speech Components* → *Half-Duplex SLMs* → *Full-Duplex SLMs* → *Agentic Speech Interaction*. | [Roadmap](#roadmap) |
+| **🔬 Internalization Taxonomy** | Organizes half-duplex & full-duplex architectures by how deeply response generation and conversational control are internalized into the backbone. | [Taxonomy](#taxonomy) |
+| **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
+| **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
+
+---
+
 
 ## Roadmap
 
