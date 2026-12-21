@@ -71,7 +71,7 @@
 <table>
   <tr>
     <td align="center" valign="middle" width="180" height="100">
-      <a href="https://github.com/HITsz-TMG/Lychee-FD"><img src="assets/logos/lychee_fd.png" width="44" height="44" alt="Lychee-FD"/><br/><b>Lychee-FD ⭐</b></a>
+      <a href="https://github.com/HITsz-TMG/Lychee-FD"><img src="assets/logos/lychee_fd.png" width="44" height="44" alt="Lychee-FD"/><br/><b>Lychee-FD</b></a>
     </td>
     <td align="center" valign="middle" width="180" height="100">
       <a href="https://github.com/AmphionTeam/AmphionLive"><img src="assets/logos/amphion.png" width="44" height="44" alt="AmphionLive"/><br/><b>AmphionLive</b></a>
@@ -105,7 +105,7 @@
   </tr>
 </table>
 
-### 🗺️ Highlight Project List
+### ⭐ Highlight Project List
 
 | Date | Work | Org | Paradigm | Why It Matters | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
