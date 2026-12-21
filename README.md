@@ -159,28 +159,11 @@ Accompanying our **58-page comprehensive review** (co-authored by **30+ research
 | **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
 | **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
 
----
-
-## 📦 What's Inside at a Glance
-
-Accompanying our **58-page comprehensive review** (co-authored by **30+ researchers across 7 academic & industrial institutions**, synthesizing **267 survey references** + a continuously updated frontier index), this repository maps the full landscape of speech-centric interaction:
-
-| Pillar | What You'll Find | Jump To |
-| :--- | :--- | :--- |
-| **🗺️ 4-Stage Evolution Roadmap** | Traces the field from *Speech Components* → *Half-Duplex SLMs* → *Full-Duplex SLMs* → *Agentic Speech Interaction*. | [Roadmap](#roadmap) |
-| **🔬 Internalization Taxonomy** | Organizes half-duplex & full-duplex architectures by how deeply response generation and conversational control are internalized into the backbone. | [Taxonomy](#taxonomy) |
-| **🤖 Beyond Chat: Action & Memory** | Deep dive into *Speech-Grounded Task Revisability* across **Tools**, **Multi-Agent Delegation**, **Embodiment**, and **Lifelong Memory**. | [Stage 4](#4-agentic-speech-interaction) |
-| **📊 17+ Tasks & 20+ Agent Benchmarks** | Unified evaluation landscape covering conversational control, paralinguistics, multi-party dynamics, agentic execution, and training corpora. | [Benchmarks](#datasets--benchmarks) |
-
----
-
-
 ## Roadmap
 
 The roadmap traces the expanding scope of speech-centric interaction across speech components, half-duplex SLMs, full-duplex SLMs, and emerging agentic speech interaction.
 
 <div align="center">
-<!-- Upload Figure 1 to assets/figures/fig1_roadmap.png -->
 <img src="assets/figures/fig1_roadmap.png" width="100%" alt="Roadmap of Speech Interaction"/>
 </div>
 
@@ -194,8 +177,6 @@ The taxonomy connects the core research questions of speech-centric interaction 
 </div>
 
 ### 1. Speech Components
-
-<!-- Upload Figure 3 to assets/figures/fig3_speech_components.png -->
 
 <div align="center"><img src="assets/figures/fig3_speech_components.png" width="100%" alt="Speech Components"/></div>
 
@@ -220,6 +201,13 @@ The taxonomy connects the core research questions of speech-centric interaction 
 | [SPIRIT-LM](https://arxiv.org/abs/2402.05755)       | 2025     | TACL      | Units (+ pitch/style)  | Interleaves HuBERT units with text; the Expressive variant adds pitch and style tokens.                                                   | [Paper](https://arxiv.org/abs/2402.05755) · [Code](https://github.com/facebookresearch/spiritlm) · [Model](https://github.com/facebookresearch/spiritlm/blob/main/checkpoints/README.md) |
 | [CosyVoice](https://arxiv.org/abs/2407.05407) | 2024 | arXiv | Supervised semantic (VQ) | Derives semantic tokens from a supervised multilingual ASR encoder; an LLM and conditional flow model perform text-to-speech synthesis. | [Paper](https://arxiv.org/abs/2407.05407) · [Code](https://github.com/QwenAudio/CosyVoice) · [Model](https://huggingface.co/FunAudioLLM/CosyVoice-300M-Instruct) |
 | [DC-Spin](https://www.isca-archive.org/interspeech_2025/chang25_interspeech.html) | 2025 | Interspeech | Semantic, speaker-invariant | Double-codebook speaker-invariant clustering extracts phonetic tokens that remain robust to speaker and input variations. | [Paper](https://www.isca-archive.org/interspeech_2025/chang25_interspeech.html) |
+| [vq-wav2vec](https://arxiv.org/abs/1910.05453) | 2020 | ICLR | Self-supervised VQ | Discretizes continuous wav2vec representations via Gumbel-Softmax or k-means for NLP-style pretraining. | [Paper](https://arxiv.org/abs/1910.05453) · [Code](https://github.com/facebookresearch/fairseq) |
+| [SoundStream](https://arxiv.org/abs/2107.03312) | 2021 | TASLP | RVQ acoustic codec | End-to-end neural audio codec using residual vector quantization across variable bitrates. | [Paper](https://arxiv.org/abs/2107.03312) |
+| [FACodec](https://arxiv.org/abs/2403.03100) | 2024 | ICML | Factorized RVQ | Disentangles speech into content, prosody, acoustic detail, and timbre subspaces for NaturalSpeech 3. | [Paper](https://arxiv.org/abs/2403.03100) · [Demo](https://speechresearch.github.io/naturalspeech3) |
+| [Mimi](https://arxiv.org/abs/2410.00037) | 2024 | arXiv | 12.5 Hz semantic–acoustic RVQ | Causal streaming neural audio codec from Moshi distilling WavLM semantics into the first quantizer. | [Paper](https://arxiv.org/abs/2410.00037) · [Code](https://github.com/kyutai-labs/moshi) |
+| [WavTokenizer](https://arxiv.org/abs/2408.16532) | 2025 | ICLR | Single-codebook (40–75 Hz) | Compresses speech, music, and audio into a single quantizer stream for audio language modeling. | [Paper](https://arxiv.org/abs/2408.16532) |
+| [X-Codec](https://arxiv.org/abs/2408.17175) | 2025 | ICLR | Semantic-enhanced RVQ | Incorporates semantic features from pretrained SSL encoders into acoustic codec quantization. | [Paper](https://arxiv.org/abs/2408.17175) |
+| [DualCodec](https://arxiv.org/abs/2505.13000) | 2025 | arXiv | 12.5 Hz / 25 Hz dual-stream | Encodes SSL semantics and waveforms in parallel streams for low-frame-rate speech generation. | [Paper](https://arxiv.org/abs/2505.13000) |
 
 #### 1.2 Continuous Speech Representation
 
@@ -254,13 +242,7 @@ Half-duplex SLMs organize conversation into alternating user and system
 turns. The taxonomy distinguishes text-centric cascades, Thinker–Talker
 systems, and native end-to-end models.
 
-> Half-duplex systems organize perception and generation into
-> alternating turns. Core model modalities define three categories:
-> text-to-text in cascaded systems, speech-to-text in Thinker–Talker
-> systems, and speech-to-speech representation modeling in native
-> end-to-end systems. Incremental processing and streaming generation
-> can operate within alternating turns without making a system
-> full-duplex.
+> Half-duplex systems organize perception and generation into alternating turns. Core model modalities define three categories: text-to-text in cascaded systems, speech-to-text in Thinker–Talker systems, and speech-to-speech representation modeling in native end-to-end systems. Incremental processing and streaming generation can operate within alternating turns without making a system full-duplex.
 
 #### 2.1 Text-Centric Cascades
 
@@ -362,6 +344,8 @@ Interaction**
 | [Gemini 3.8 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/)  | 2026     | Product   | Google           | –                         | Audio input, low-latency speech generation, multimodal context, and reasoning.                  | [Project](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/) |
 | [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)                                                             | 2026     | Product   | OpenAI           | –                         | Native speech I/O with reasoning, instruction following, and tool integration.                  | [Project](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) |
 | [Qwen-Audio-3.1-Realtime-Plus](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-plus)                                 | 2026     | Product   | Alibaba          | –                         | Push-to-talk turn-based mode with function calling and search.                                  | [Project](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-realtime-plus) |
+| [Gemini Live 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 2026 | Product | Google | – | Production-scale real-time conversational engine supporting 70+ languages, 2,000+ voices, and asynchronous tool workflows via Live API. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) |
+| [Muse Realtime Voice](https://research.meta.ai/blog/muse-realtime-voice) | 2026 | Product | Meta | – | Low-cost ($0.02/min) agentic S2S model (AA S2S: 87) pairing Fast Thinking with asynchronous client/server delegation across 200+ voices. | [Research](https://research.meta.ai/blog/muse-realtime-voice) · [Dev Blog](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice) · [Docs](https://dev.meta.ai/docs/muse-realtime-voice) |
 
 ### 3. Full-Duplex SLMs
 
@@ -375,15 +359,9 @@ system engages. The three paradigms below are organized by the degree to
 which control responsibilities are internalized in the language-model
 backbone.
 
-> Full-duplex systems listen while speaking. The survey separates them
-> by where the listen/speak decision is made: outside the core model
-> (module-level external control), on the content model's hidden states
-> (semi-embedded semantic assistance), or inside the generated sequence
-> itself (native dynamic interaction).
+> Full-duplex systems listen while speaking. The survey separates them by where the listen/speak decision is made: outside the core model (module-level external control), on the content model's hidden states (semi-embedded semantic assistance), or inside the generated sequence itself (native dynamic interaction).
 
 #### 3.1 Module-Level External Control
-
-**VAD / EoT / FSM / Dialogue Manager outside the Core LM**
 
 | **Name**                                         | **Year** | **Venue** | **Organization** | **Control Module**                     | **Highlight**                                                                                          | Resources |
 |--------------------------------------------------|----------|-----------|------------------|----------------------------------------|--------------------------------------------------------------------------------------------------------|-----------|
@@ -393,10 +371,15 @@ backbone.
 | [X-Talk](https://arxiv.org/abs/2512.18706)       | 2025     | arXiv     | –                | Event bus + VAD                        | Duplex behavior emerges from an event-driven bus coordinating modular components.                      | [Paper](https://arxiv.org/abs/2512.18706) · [Code](https://github.com/RRRealCedric/xtalk-self-evolving) |
 | [FastTurn](https://arxiv.org/abs/2604.01897)     | 2026     | arXiv     | –                | Streaming CTC + acoustic turn detector | Uses partial CTC transcripts and acoustic cues to anticipate end-of-turn, hesitation, and backchannel. | [Paper](https://arxiv.org/abs/2604.01897) · [Code](https://github.com/ASLP-lab/FastTurn) · [Data](https://huggingface.co/datasets/ASLP-lab/FastTurn-Testset) |
 | [SoulX-Duplug](https://arxiv.org/abs/2603.14877) | 2026     | arXiv     | Soul AI          | Streaming state predictor              | Plug-and-play semantic VAD with joint ASR supervision for a frozen downstream LLM.                     | [Paper](https://arxiv.org/abs/2603.14877) · [Code](https://github.com/Soul-AILab/SoulX-Duplug) · [Model](https://huggingface.co/Soul-AILab/SoulX-Duplug-0.6B) · [Data](https://huggingface.co/datasets/Soul-AILab/SoulX-Duplug-Eval) |
+| [TurnGPT](https://aclanthology.org/2020.findings-emnlp.268/) | 2020 | EMNLP Findings | KTH | Linguistic turn-shift LM | Predicts and projects turn-completion points incrementally from spoken dialogue context. | [Paper](https://aclanthology.org/2020.findings-emnlp.268/) · [arXiv](https://arxiv.org/abs/2010.10874) |
+| [VAP](https://github.com/ErikEkstedt/VoiceActivityProjection) | 2022 | Interspeech | KTH | Dual-channel projection model | Self-supervised Transformer predicting upcoming 2 s dual-speaker voice activity states for turn-taking and backchannels. | [Code](https://github.com/ErikEkstedt/VoiceActivityProjection) · [Project](https://erikekstedt.github.io/VAP/) |
+| [RC-TurnGPT](https://arxiv.org/abs/2305.02036) | 2023 | ACL Findings | KTH | Response-conditioned LM | Conditions turn-taking prediction on candidate system responses to jointly score timing and reply fit. | [Paper](https://arxiv.org/abs/2305.02036) |
+| [SID](https://arxiv.org/abs/2603.24144) | 2026 | arXiv | – | Streaming LLM interruption detector | Sequentially classifies user speech frames to distinguish genuine interruptions from backchannels and background noise. | [Paper](https://arxiv.org/abs/2603.24144) · [Code](https://github.com/xkx-hub/SID-bench) |
+| [Next-Turn](https://arxiv.org/abs/2606.18094) | 2026 | Interspeech | – | Duration-aware endpoint detector | Anticipates turn completion by predicting time-to-next-speech-onset continuously during pauses. | [Paper](https://arxiv.org/abs/2606.18094) |
+| [FD-VAD](https://arxiv.org/abs/2609.35791) | 2026 | arXiv | – | Semantic streaming VAD | Full-duplex semantic endpoint detection balancing turn responsiveness and premature cut-in suppression. | [Paper](https://arxiv.org/abs/2609.35791) |
+| [Gvoice-Turn](https://arxiv.org/abs/2612.01745) | 2026 | arXiv | – | Joint streaming ASR + word-level turn head | Unifies multi-turn streaming ASR with revisable word-level turn-state prediction using delayed decision refinement. | [Paper](https://arxiv.org/abs/2612.01745) |
 
 #### 3.2 Semi-Embedded Semantic Assistance
-
-**Auxiliary Timing Prediction on a Shared Content Backbone**
 
 | **Name**                                        | **Year** | **Venue** | **Shared Representation**                               | **Timing Prediction**                          | **Training**                            | **Response Control**                         | Resources |
 |-------------------------------------------------|----------|-----------|---------------------------------------------------------|------------------------------------------------|-----------------------------------------|----------------------------------------------|-----------|
@@ -404,23 +387,13 @@ backbone.
 | [MinMo](https://arxiv.org/abs/2501.06282)       | 2025     | arXiv     | Content-LLM hidden states                               | Duplex predictor: respond or stop output       | Predictor-only duplex alignment         | Start reply or stop speech output            | [Paper](https://arxiv.org/abs/2501.06282) · [Project](https://qwenaudio.github.io/minmo/) |
 | [SpokenUS](https://arxiv.org/abs/2603.16783)    | 2026     | arXiv     | LLM states with task goal, profile, and history         | Listen; barge-in; turn-end                     | Joint text, speech, and turn objectives | Smoothed decisions trigger speech generation | [Paper](https://arxiv.org/abs/2603.16783) · [Code](https://github.com/holi-lab/SpokenUS) · [Data](https://huggingface.co/datasets/holi-lab/SpokenTOD) |
 | [UAF](https://arxiv.org/abs/2604.19221)         | 2026     | arXiv     | Shared LLM states with speaker, audio, and text context | Separate VAD and turn heads                    | Multi-task objectives; LoRA tuning      | Separate state tracking from text generation | [Paper](https://arxiv.org/abs/2604.19221) |
-
-**Behavior Control and Response Selection on Native Backbones**
-
-| **Name**                                                     | **Year** | **Venue** | **Shared Representation**                              | **Timing Prediction**             | **Training**                          | **Response Control**                | Resources |
-|--------------------------------------------------------------|----------|-----------|--------------------------------------------------------|-----------------------------------|---------------------------------------|-------------------------------------|-----------|
+| [VITA](https://arxiv.org/abs/2408.05211) | 2024 | arXiv | Multimodal LLM audio-visual states | State token for non-awakening query filtering | Multi-stage multimodal instruction tuning | Dual-model duplex deployment for barge-in interruption | [Paper](https://arxiv.org/abs/2408.05211) |
 | [Controlling Backchannels](https://arxiv.org/abs/2609.29418) | 2026     | arXiv     | Hidden states of the base model (PersonaPlex, F-Actor) | Auxiliary assistant-BC onset head | Backchannel-onset supervision         | Threshold-triggered BC generation   | [Paper](https://arxiv.org/abs/2609.29418) |
 | [RePlay](https://arxiv.org/abs/2609.31588)                   | 2026     | arXiv     | Retained PersonaPlex hidden states                     | Turn-timing and retrieval heads   | Turn-head and retrieval-head training | Select and play prerecorded replies | [Paper](https://arxiv.org/abs/2609.31588) |
-
-**Related Speech-Decision Readout (not an online dialogue controller)**
-
-| **Name**                                      | **Year** | **Venue** | **Shared Representation**               | **Timing Prediction**      | **Training**                                    | **Response Control**                     | Resources |
-|-----------------------------------------------|----------|-----------|-----------------------------------------|----------------------------|-------------------------------------------------|------------------------------------------|-----------|
 | [DuplexJev](https://arxiv.org/abs/2610.02638) | 2026     | arXiv     | Audio- and query-conditioned LLM states | Answer-option token scores | Frozen LLM; option supervision and distillation | Read option scores without full decoding | [Paper](https://arxiv.org/abs/2610.02638) · [Code](https://github.com/adventists-ai/duplexjev) · [Model](https://huggingface.co/adventists-ai/DuplexJev-4B-Para) |
 
 #### 3.3 Native Dynamic Interaction
 
-**Multi-Stream Parallel Modeling**
 
 | **Name**                                                  | **Year** | **Venue** | **Sequence Layout**            | **Highlight**                                                                                                        | Resources |
 |-----------------------------------------------------------|----------|-----------|--------------------------------|----------------------------------------------------------------------------------------------------------------------|-----------|
@@ -431,44 +404,35 @@ backbone.
 | [NTPP](https://arxiv.org/abs/2506.00975)                  | 2025     | ICML      | Dual-channel token pairs       | Jointly predicts token pairs of both channels to model overlap, backchannel, and pauses.                             | [Paper](https://arxiv.org/abs/2506.00975) · [Code](https://github.com/Chaos96/NTPP) · [Model](https://huggingface.co/aigc-x/NTPP) |
 | [DuplexSLA](https://arxiv.org/abs/2605.20755) | 2026 | arXiv | User audio + assistant audio + action stream (160 ms) | Synchronizes listening, speech generation, planning, and structured tool calls on a shared chunk timeline with native turn control. | [Paper](https://arxiv.org/abs/2605.20755) · [Code](https://github.com/hyzhang24/DuplexSLA) · [Project](https://hyzhang24.github.io/DuplexSLA/) |
 | [MoshiRAG](https://arxiv.org/abs/2604.12928) | 2026 | arXiv | Full-duplex speech streams + asynchronous retrieval | Selectively retrieves external knowledge while conversation continues, grounding factual replies without blocking the duplex interface. | [Paper](https://arxiv.org/abs/2604.12928) · [Code](https://github.com/kyutai-labs/moshi-rag) · [Model](https://huggingface.co/collections/kyutai/moshirag-release) |
-| [Lychee-FD](https://doi.org/10.18653/v1/2026.acl-long.419) | 2026 | ACL | Hierarchical modality separation + semantic channel | Mitigates acoustic–semantic interference in native full-duplex SLMs via deep-layer separation and semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) |
-| [Realtime-Venus](https://arxiv.org/abs/2609.13814) | 2026 | arXiv | Dual-loop multimodal streaming | Coordinates proactive audio–visual full-duplex dialogue with asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2609.13814) |
+| [Lychee-FD](https://doi.org/10.18653/v1/2026.acl-long.419) | 2026 | ACL *(Outstanding Paper)* | Hierarchical modality separation + semantic channel | Mitigates acoustic–semantic interference in native full-duplex SLMs via deep-layer separation and semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
+| [Realtime-Venus](https://arxiv.org/abs/2609.13814) | 2026 | arXiv | Dual-loop multimodal streaming | Coordinates proactive audio–visual full-duplex dialogue with asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
 | [DuplexOmni](https://arxiv.org/abs/2606.09186) | 2026 | arXiv | Streaming audiovisual + async reasoning | Decouples live listening, seeing, and speaking from asynchronous reasoning and tool execution. | [Paper](https://arxiv.org/abs/2606.09186) |
 | [MultiTalk](https://arxiv.org/abs/2609.36903) | 2026 | arXiv | Multi-party bilingual duplex stream | Scales native full-duplex speech models to long, multi-party English–Chinese conversations with speaker tracking. | [Paper](https://arxiv.org/abs/2609.36903) |
 | [D2](https://arxiv.org/abs/2610.17124) | 2026 | arXiv | Streaming-distilled full-duplex backbone | Converts half-duplex backbones into full-duplex SLMs via decoder-free streaming distillation and dialogue fine-tuning. | [Paper](https://arxiv.org/abs/2610.17124) |
-
-**Flattened Sequences and Chunk-Based Alternation**
-
-| **Name**                                                   | **Year** | **Venue** | **Sequence Layout**                          | **Highlight**                                                                                                 | Resources |
-|------------------------------------------------------------|----------|-----------|----------------------------------------------|---------------------------------------------------------------------------------------------------------------|-----------|
 | [SyncLLM](https://aclanthology.org/2024.emnlp-main.1192/)  | 2024     | EMNLP     | Fixed-duration chunk alternation             | Estimates the not-yet-arrived user chunk to prepare the next reply, then replaces it with the observed input. | [Paper](https://aclanthology.org/2024.emnlp-main.1192/) |
 | [OmniFlatten](https://aclanthology.org/2025.acl-long.709/) | 2025     | ACL       | Flattened user-speech / text / speech chunks | Progressive modality → half-duplex → full-duplex training of a standard GPT; silence tokens fill gaps.        | [Paper](https://aclanthology.org/2025.acl-long.709/) · [Demo](https://omniflatten.github.io/) |
 | [MiniCPM-o 4.5](https://arxiv.org/abs/2604.27393)          | 2026     | arXiv     | Time-window interleaving (TAIL)              | Time-Aligned Interleaving adjusts text per chunk to playback progress so text does not run ahead of speech.   | [Paper](https://arxiv.org/abs/2604.27393) · [Code (MiniCPM)](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
-
-**Explicit State Tokens**
-
-| **Name**                                               | **Year** | **Venue** | **Sequence Layout**                             | **Highlight**                                                                                                        | Resources |
-|--------------------------------------------------------|----------|-----------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-----------|
 | [SALMONN-omni](https://arxiv.org/abs/2505.17060)       | 2025     | NeurIPS   | Chunked continuous features + <shift>/<think>   | State tokens trigger listen–speak transitions; DPO separates interruptions from acknowledgments.                     | [Paper](https://arxiv.org/abs/2505.17060) · [Code (SALMONN)](https://github.com/bytedance/SALMONN) |
 | [BayLing-Duplex](https://arxiv.org/abs/2606.14528)     | 2026     | arXiv     | Flattened sequence with fine-grained end states | Separates text-end from speech-end; silence-token down-weighting raises 3 s turn-taking success from 60.3% to 88.9%. | [Paper](https://arxiv.org/abs/2606.14528) · [Code](https://github.com/BayLing-Models/BayLing-Duplex) · [Model](https://huggingface.co/BayLing-Models/BayLing-Duplex) |
 | [Covo-Audio-Chat-FD](https://arxiv.org/abs/2602.09823) | 2026     | arXiv     | THINK / SHIFT / BREAK tokens                    | Output stream continuously emits control tokens that start and stop speaking.                                        | [Paper](https://arxiv.org/abs/2602.09823) · [Code (Covo-Audio)](https://github.com/Tencent/Covo-Audio) |
 | [AdaptDuplex](https://arxiv.org/abs/2609.29217) | 2026 | arXiv | Adaptive windows + explicit behavior tokens | Extends Qwen3-Omni with variable control windows, bounded text–speech lead, and non-blocking reasoning; token logits expose runtime behavior control. | [Paper](https://arxiv.org/abs/2609.29217) · [Project](https://adaptduplex.github.io/) |
-
-**Interaction Training and Behavior Control**
-
-| **Name**                                                    | **Year** | **Venue**    | **Sequence Layout**            | **Highlight**                                                                                       | Resources |
-|-------------------------------------------------------------|----------|--------------|--------------------------------|-----------------------------------------------------------------------------------------------------|-----------|
 | [F-Actor](https://arxiv.org/abs/2601.11329)                 | 2026     | ACL Findings | Prompt-conditioned full-duplex | Instructions set who initiates and how many backchannels / assistant interruptions occur.           | [Paper](https://arxiv.org/abs/2601.11329) · [Code](https://github.com/MaikeZuefle/f-actor) · [Model](https://huggingface.co/maikezu/f-actor) · [Data](https://huggingface.co/datasets/maikezu/f-actor-behavior-sd-mimi) |
 | [Interactivity Alignment](https://arxiv.org/abs/2606.11167) | 2026     | arXiv        | Moshi / PersonaPlex            | Multi-objective RL on real pause/turn/backchannel/barge-in segments with a response-quality reward. | [Paper](https://arxiv.org/abs/2606.11167) · [Data](https://huggingface.co/datasets/kyutai/interactivity-alignment-samples) |
 | [PersonaPlex](https://arxiv.org/abs/2602.06053)             | 2026     | ICASSP       | Moshi-style multi-stream       | Role descriptions and reference voices in the prompt control persona and voice.                     | [Paper](https://arxiv.org/abs/2602.06053) · [Code](https://github.com/NVIDIA/personaplex) · [Model](https://huggingface.co/nvidia/personaplex-7b-v1) |
+| [Seeduplex](https://research.doubao.com/en/seeduplex) | 2026 | Product | Native dual-stream speech LLM | ByteDance Seed native full-duplex speech model supporting low-latency overlapping conversation and interruption handling. | [Project](https://research.doubao.com/en/seeduplex) |
+| [Higgs Realtime Duplex](https://www.boson.ai/blog/higgs-realtime-duplex) | 2026 | Product | 160 ms audio–visual–text chunks (45B MoE) | Native full-duplex omni front model supporting simultaneous listening, vision, synchronized live avatar rendering, and async delegation. | [Blog](https://www.boson.ai/blog/higgs-realtime-duplex) · [API](https://www.boson.ai/higgs-realtime) |
+| [Shizuku-Duplex](https://shizuku.ai/en/blog/1/) | 2026 | Product | 80 ms ticks + Inner Monologue | Native Japanese full-duplex dialogue model combining Inner Monologue timing control with asynchronous background search and tool execution. | [Blog](https://shizuku.ai/en/blog/1/) |
+| [Qwen-Audio-3.1-Live](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) | 2026 | Product | Hosted full-duplex voice + async delegation | Real-time duplex voice frontend sustaining live dialogue and progress updates while delegating tasks via Client or Responses modes. | [Docs](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) |
+| [AmphionLive](https://arxiv.org/abs/2612.13684) | 2026 | arXiv | 80 ms Thinker–Talker parallel streams | Open-source 0.6B–9B full-duplex voice agent trained on 55.8k-hr *EmiliaDuplex* with coding-agent plugins and macOS `VoiceControl-9B`. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) · [Demo](https://amphionlive.github.io) · [Data](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) |
+| [Sophon-Realtime v2](https://arxiv.org/abs/2612.12517) | 2026 | arXiv | Anchor–Producer dual-stream (29B) | Apache-2.0 full-duplex voice model pairing early spoken delivery with a parallel thinking stream ("Speak Early, Commit Late", 97.1 Big Bench Audio). | [Paper](https://arxiv.org/abs/2612.12517) · [Code](https://github.com/adventists-ai/sophon-realtime) |
+| [Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 2026 | Product | Continuous 3-track AV full-duplex stream | Google's first native full-duplex audiovisual model simultaneously listening, speaking, and watching 1 FPS camera/screen video with proactive interjections. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · [Model Card](https://deepmind.google/models/model-cards/gemini-live-duplex-1/) · [Docs](https://aistudio.google.com/docs/live-api/duplex) |
+| [Gradium Full-Duplex TTS](https://gradium.ai/blog/full-duplex-tts-dec-2026) | 2026 | Product | Multi-speaker parallel streaming audio | Single streaming TTS model generating multi-speaker conversations where voices hear, interrupt, laugh, and overlap in real time. | [Blog](https://gradium.ai/blog/full-duplex-tts-dec-2026) · [Product](https://gradium.ai/full-duplex-tts) |
+| [GPT-Live-1.2 (& Quip)](https://openai.com/index/introducing-gpt-live-1-2/) | 2026 | Product | Native full-duplex audio + live video stream | Extends GPT-Live with simultaneous camera/screen perception across ChatGPT and API, 40+ voices, and configurable `speech_eagerness` timing control. | [Announcement](https://openai.com/index/introducing-gpt-live-1-2/) · [System Card](https://deploymentsafety.openai.com/gpt-live-1-2) |
+| [Raon-SpeechChat](https://arxiv.org/abs/2605.23912) | 2026 | arXiv | Causal encoder + interleaved text/speech + `SIL` token | Extends 9B Raon-Speech to real-time full-duplex English/Korean dialogue with explicit listen/speak state transitions and dedicated `SIL` tokens. | [Paper](https://arxiv.org/abs/2605.23912) |
 
 ### 4. Agentic Speech Interaction
 
-> Agentic interaction extends spoken dialogue to tool environments,
-> other agents, robotic embodiment, and lifelong memory. Voice keeps a
-> continuous, interruptible entry point for the user, while task
-> correctness depends on task representation, shared state, and
-> execution protocol.
+> Agentic interaction extends spoken dialogue to tool environments, other agents, robotic embodiment, and lifelong memory. Voice keeps a continuous, interruptible entry point for the user, while task correctness depends on task representation, shared state, and execution protocol.
 
 #### 4.1 Interaction with Tool Environment
 
@@ -484,6 +448,16 @@ backbone.
 | [AudioToolAgent](https://arxiv.org/abs/2510.02995) | 2025     | arXiv     | Central LLM → audio QA / ASR tools                | Central LLM selects tools, issues follow-up queries, and arbitrates conflicting outputs. | [Paper](https://arxiv.org/abs/2510.02995) · [Code](https://github.com/GLJS/AudioToolAgent) |
 | [AURA](https://arxiv.org/abs/2506.23049)           | 2025     | arXiv     | Speech → ReAct → calendar/contacts/email/web APIs | Speech-to-speech task agent handling compound multi-turn goals with external tools.      | [Paper](https://arxiv.org/abs/2506.23049) |
 | [SIA](https://arxiv.org/abs/2605.13360) | 2026 | arXiv | Streaming inputs → asynchronous reasoning / tools | Speculative tool calls overlap incoming information and external execution; subsequent inputs can revise an earlier speculative action. | [Paper](https://arxiv.org/abs/2605.13360) |
+| [Freefall](https://github.com/walidboulanouar/freefall) | 2026 | GitHub (MIT) | Voice + changed screen frames → BYOK planner / MCP → OS | Most popular open-source Skydive alternative for macOS (Win/Linux preview) with background mode, local STT, safety gates, and MCP server. | [Code](https://github.com/walidboulanouar/freefall) |
+| [Opensky](https://github.com/saadkamal/opensky) | 2026 | GitHub (MIT) | Voice/text → Gemini Live / Realtime / Ollama+Whisper → OS | Cross-platform (macOS, Windows, Linux) desktop agent supporting both cloud live APIs and fully offline local execution. | [Code](https://github.com/saadkamal/opensky) |
+| [Open-Skydive](https://github.com/Anil-matcha/open-skydive) | 2026 | GitHub | Voice/text + screen → local STT / BYOK / CLI → OS | Open-source macOS/cross-platform desktop agent supporting on-device Parakeet/Whisper STT, dry-run/guide overlays, and background app control. | [Code](https://github.com/Anil-matcha/open-skydive) |
+| [DeskDive](https://github.com/lymvista/DeskDive) | 2026 | GitHub (Apache-2.0) | Rust <6 ms capture + BYOK / stdio MCP → OS | Compact (~16 MB) cross-platform Rust desktop agent featuring low-latency frame capture, app exclusions, and physical-click safety gates. | [Code](https://github.com/lymvista/DeskDive) |
+| [iCode Dive](https://github.com/icodehq/icode-dive) | 2026 | GitHub (Apache-2.0) | Local voice + Go harness → GUI & CLI coding agents | Cross-platform Go voice-to-desktop harness integrating GUI actions with Claude Code, Codex CLI, Gemini CLI, Cursor, and Windsurf. | [Code](https://github.com/icodehq/icode-dive) |
+| [Dive Makeup](https://github.com/web-casa/divemakeup) | 2026 | GitHub | Pure Go runtime + BYOK / MCP → Win/Mac/Linux OS | Lightweight cross-platform Go desktop agent emphasizing read-only default safety mode and Keychain credential isolation. | [Code](https://github.com/web-casa/divemakeup) |
+| [LocalDive](https://github.com/EschatiaLabs/localdive) | 2026 | GitHub (Apache-2.0) | Local Whisper/Kokoro + local planner & Deixis clicker → OS | Zero-cloud, air-gapped desktop automation stack executing speech, planning, and UI grounding completely on-device. | [Code](https://github.com/EschatiaLabs/localdive) |
+| [Spacedive](https://github.com/abuzar0013/spacedive) | 2026 | GitHub (MIT) | Native Swift + Gemini Live API + AX/OCR → macOS tools | macOS voice computer-use agent built natively around Gemini Live for real-time spoken feedback alongside OS clicking and typing. | [Code](https://github.com/abuzar0013/spacedive) |
+| [Opendive](https://github.com/BOT-HARI-01/opendive) | 2026 | GitHub (MIT) | Electron + Gemini Live / local Whisper + XDG Portal → OS | Open-source voice-and-screen desktop agent validated natively on Linux GNOME Wayland with experimental macOS and Windows builds. | [Code](https://github.com/BOT-HARI-01/opendive) |
+| [NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 2026 | GitHub | Dual off-the-shelf VLM perception–action loop (~900 LoC) | Minimal training-free reference implementation driving desktop, web, or robotic control loops for macOS and Linux. | [Code](https://github.com/TianyuCodings/NanoSkydive) |
 
 **Native Omni Tool Use and Runtime Coordination**
 
@@ -503,6 +477,10 @@ backbone.
 | [VoiceChat (NemotronLabs)](https://arxiv.org/abs/2609.21967) | 2026 | arXiv | Full-duplex S2S + dedicated function channel | Open full-duplex speech-to-speech model supporting structured tool calling through a separate function channel. | [Paper](https://arxiv.org/abs/2609.21967) |
 | [Heard Enough to Act](https://arxiv.org/abs/2610.34653) | 2026 | arXiv | Incremental speech → early tool invocation | Learns when accumulated spoken evidence is sufficient to trigger tool calls early without waiting for turn end. | [Paper](https://arxiv.org/abs/2610.34653) |
 | [Spoken Function Calling](https://arxiv.org/abs/2608.05126) | 2026 | arXiv | Raw speech + schema → structured call | Conditions function calling directly on audio and schemas, explicitly marking missing arguments for clarification. | [Paper](https://arxiv.org/abs/2608.05126) |
+| [OpenAI Skydive](https://openai.com/index/meet-skydive/) | 2026 | Product | Live desktop video + raw audio tokens → OS actions + overlays | Streams full-desktop video and raw audio directly into macOS/Windows OS actions (17x–26x faster response; OSWorld 2.1 cut from 11 min to ~2 min). | [Announcement](https://openai.com/index/meet-skydive/) |
+| [AmphionLive](https://arxiv.org/abs/2612.13684) | 2026 | arXiv | 80 ms full-duplex frontend → native tools, CLI & macOS VoiceControl | Open-source 0.6B–9B voice agent supporting mid-sentence steering, coding-agent plugins (DSH, Pi, Claude Code, Codex CLI), and `VoiceControl-9B` desktop actions. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) · [Demo](https://amphionlive.github.io) |
+| [Doppio](https://github.com/bigai-nlco/Doppio) | 2026 | GitHub | Full-duplex voice + Jev fast decision → macOS actions | Open-source full-duplex macOS desktop agent from BIGAI NLCo that listens while speaking and acting, enabling mid-execution spoken corrections. | [Code](https://github.com/bigai-nlco/Doppio) |
+| [Sophon-Realtime v2](https://arxiv.org/abs/2612.12517) | 2026 | arXiv | Parallel speaking + thinking streams → OpenAI Realtime / delegation API | Open 29B full-duplex voice model achieving 49% tool-calling Pass@1 on FDB v3 with server-side barge-in and live delegation events. | [Paper](https://arxiv.org/abs/2612.12517) · [Code](https://github.com/adventists-ai/sophon-realtime) |
 
 #### 4.2 Interaction with Agents
 
@@ -522,7 +500,16 @@ backbone.
 | [OpenAI Skydive](https://openai.com/index/meet-skydive/) | 2026 | Product | Native live vision–voice–action loop | Streams live desktop video and raw audio directly into high-frequency computer-use actions with screen overlays and real-time spoken redirection. | [Announcement](https://openai.com/index/meet-skydive/) |
 | [Sage-Interaction](https://arxiv.org/abs/2612.02084) | 2026 | arXiv | Full-duplex omni frontend → async backend | Open-source 9B audio–visual full-duplex model with proactive streaming video understanding and asynchronous background task delegation. | [Paper](https://arxiv.org/abs/2612.02084) · [Code](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/) |
 | [MOSS-Live](https://github.com/OpenMOSS/MOSS-Live) | 2026 | Project | Full-duplex omni frontend ↔ coordination layer ↔ tools | Full-duplex audio–visual interaction system with live camera/screen perception, selective attention, and non-blocking background tool execution. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
-| [Realtime-Venus](https://arxiv.org/abs/2609.13814) | 2026 | arXiv | Dual-loop multimodal frontend ↔ async backend | Coordinates proactive audio–visual full-duplex dialogue with asynchronous background reasoning and tool delegation via a dual-loop runtime. | [Paper](https://arxiv.org/abs/2609.13814) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
+| [Realtime-Venus](https://arxiv.org/abs/2609.13814) | 2026 | arXiv | Dual-loop multimodal frontend ↔ async backend | Coordinates proactive audio–visual full-duplex dialogue with asynchronous background reasoning and tool delegation via a dual-loop runtime. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
+| [GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) | 2026 | Product | Full-duplex AV frontend → Responses / client backend | Extends GPT-Live with simultaneous camera/screen video (passing up to 8 sampled frames per delegation) while keeping spoken dialogue uninterrupted. | [Announcement](https://openai.com/index/introducing-gpt-live-1-2/) · [System Card](https://deploymentsafety.openai.com/gpt-live-1-2) |
+| [Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/) | 2026 | Product | 410B (11.6B active) MoE omni → parallel forked agents | Native audiovisual interaction model (10 Hz dMel, 400B full-duplex tokens) that continuously sees, hears, and speaks while forking and steering parallel background sessions. | [Announcement](https://thinkingmachines.ai/news/inkling-interaction/) · [Overview](https://thinkingmachines.ai/inkling/) |
+| [Muse Realtime Voice](https://research.meta.ai/blog/muse-realtime-voice) | 2026 | Product | Fast-thinking voice frontend ↔ client/server backends | Agentic S2S model supporting non-blocking reasoning/tool delegation, with official recipes for coding agents and Mac Accessibility-tree voice computer use. | [Research](https://research.meta.ai/blog/muse-realtime-voice) · [Dev Blog](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice) · [Docs](https://dev.meta.ai/docs/muse-realtime-voice) |
+| [Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 2026 | Product | Native AV full-duplex frontend ↔ parallel Gemini reasoning | Runs background Gemini reasoning and tool calls concurrently without dead air while maintaining 1 FPS live vision and bidirectional interruptions. | [Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · [Docs](https://aistudio.google.com/docs/live-api/duplex) |
+| [Qwen-Audio-3.1-Live](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) | 2026 | Product | Duplex voice frontend ↔ Client / Responses backends | Hosted full-duplex voice service sustaining live dialogue and progress reporting while offloading complex reasoning or tool calls to backend models. | [Docs](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live) |
+| [Higgs Realtime Duplex](https://www.boson.ai/blog/higgs-realtime-duplex) | 2026 | Product | 45B MoE omni frontend + avatar ↔ async backend | 160 ms chunked audio–visual front model with synchronized face rendering that delegates heavy tool and reasoning workflows asynchronously. | [Blog](https://www.boson.ai/blog/higgs-realtime-duplex) · [API](https://www.boson.ai/higgs-realtime) |
+| [Shizuku-Duplex](https://shizuku.ai/en/blog/1/) | 2026 | Product | 80 ms Interaction Model ↔ Background Model | Separates real-time full-duplex Japanese dialogue (Inner Monologue) from asynchronous web search and tool execution without conversational pauses. | [Blog](https://shizuku.ai/en/blog/1/) |
+| [AmphionLive](https://arxiv.org/abs/2612.13684) | 2026 | arXiv | Open 80 ms full-duplex frontend ↔ in-session agent harness | Open-source voice orchestrator attaching directly as plugins to DeepSeek Harness, Pi, Claude Code, and Codex CLI with live progress and barge-in aborts. | [Paper](https://arxiv.org/abs/2612.13684) · [Code](https://github.com/AmphionTeam/AmphionLive) |
+
 
 **Peer-to-Peer and Manager–Specialist Collaboration**
 
@@ -588,6 +575,7 @@ backbone.
 | [CarMem](https://aclanthology.org/2025.coling-industry.29/) | 2025     | COLING Industry | Voice (in-car) | Extracts preferences into predefined categories and maintains redundant or contradictory entries. | [Paper](https://aclanthology.org/2025.coling-industry.29/) · [Code](https://github.com/johanneskirmayr/CarMem) |
 | [BELIEFMEM](https://aclanthology.org/2026.findings-emnlp.576/) | 2026 | EMNLP Findings | Text | Revises a history-preserving belief base through explicit update operations; superseded facts remain linked for context-dependent retrieval. | [Paper](https://aclanthology.org/2026.findings-emnlp.576/) |
 | [Voice Memory for Agentic Speech Recognition](https://arxiv.org/abs/2607.26410) | 2026 | arXiv | ASR hypotheses + text memory | A frozen corrector reads editable per-domain memory while a score-gated asynchronous optimizer updates it; no model-weight changes are required. | [Paper](https://arxiv.org/abs/2607.26410) · [Model](https://huggingface.co/huckiyang/voice-memory) · [Demo](https://huckiyang.github.io/voice-memory-notebook/) |
+| [Forgetting Without Restarting](https://arxiv.org/abs/2609.04875) | 2026 | arXiv | Text (stateful agent) | Performs counterfactual trajectory splicing and selective replay to unlearn tainted observations from KV caches and working memory without a full session reset. | [Paper](https://arxiv.org/abs/2609.04875) |
 
 **Consolidation and Organization**
 
@@ -598,6 +586,7 @@ backbone.
 | [SpeakerMem-R1](https://arxiv.org/abs/2609.26780) | 2026 | arXiv | Text (speaker-labeled dialogue) | Maintains verbatim and structured memory tracks with person / group views, then joins evidence by entity, event, and time. | [Paper](https://arxiv.org/abs/2609.26780) · [Code](https://github.com/2022hpsk/SpeakerMemR1) · [Project](https://2022hpsk.github.io/SpeakerMemR1/) |
 | [VoxPolyMem](https://arxiv.org/abs/2609.32522) | 2026 | arXiv | Speech + text | Combines cross-session speaker identification with interaction memories, facts, and participant profiles; an agent retrieves evidence across memory layers. | [Paper](https://arxiv.org/abs/2609.32522) · [Data](https://huggingface.co/datasets/VoxPolyMem/VoxPolyBench) · [Project](https://voxpolymem.github.io/VoxPolyBench/demo/) |
 | [APEX-MEM](https://aclanthology.org/2026.acl-long.749/) | 2026 | ACL | Text | Organizes temporally grounded events in an append-only property graph and resolves conflicting or evolving information at retrieval time. | [Paper](https://aclanthology.org/2026.acl-long.749/) |
+| [Zep](https://arxiv.org/abs/2501.13956) | 2025 | arXiv | Text | Bi-temporal knowledge graph memory engine dynamically tracking episodic history, entity relationships, and state evolution across sessions. | [Paper](https://arxiv.org/abs/2501.13956) |
 
 **Real-Time Retrieval and Proactive Use**
 
@@ -728,6 +717,7 @@ backbone.
 | StyleTalk                | 2024 | Style-conditioned spoken QA          | [Paper](https://aclanthology.org/2024.acl-long.358/) · [Data](https://github.com/DanielLin94144/StyleTalk) | 2,967 examples                                   |
 | StressTest | 2026 | Stress and prosody understanding | [Paper](https://aclanthology.org/2026.findings-acl.64/) · [Code](https://github.com/slp-rl/StressTest) · [Data](https://huggingface.co/datasets/slprl/StressTest) · [Model (StresSLM)](https://huggingface.co/slprl/StresSLM) · [Data (Stress-17K raw training)](https://huggingface.co/datasets/slprl/Stress-17K-raw) · [Project](https://pages.cs.huji.ac.il/adiyoss-lab/stresstest/) | Approx. 17K stress pairs |
 | Speechworthy             | 2024 | Listening preference                 | [Paper](https://aclanthology.org/2024.emnlp-main.595/) · [Code](https://github.com/amazon-science/SpeechworthyLLMs) | Approx. 20K preference pairs                     |
+| EmiliaDuplex | 2026 | Multilingual stereo full-duplex + async delegation | [Paper](https://arxiv.org/abs/2612.13684) · [Code (AmphionLive)](https://github.com/AmphionTeam/AmphionLive) · [Data](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | 55.8k hours of two-channel dialogue across 10 languages |
 
 ## Related Surveys
 
@@ -739,9 +729,10 @@ backbone.
 | [LALM Evaluation Survey](https://arxiv.org/abs/2505.15957)          | 2025     | arXiv                 | [Paper](https://arxiv.org/abs/2505.15957) · [Project](https://github.com/ckyang1124/LALM-Evaluation-Survey) |
 | [SpeechLM Survey](https://aclanthology.org/2025.acl-long.682/)      | 2025     | ACL                   | [Paper](https://aclanthology.org/2025.acl-long.682/) · [Project](https://github.com/dreamtheater123/Awesome-SpeechLM-Survey) |
 | [Voice Agent Survey](https://arxiv.org/abs/2611.29465v1)            | 2026     | arXiv                 | [Paper](https://arxiv.org/abs/2611.29465v1) |
+| [Speaking While Listening (Full-Duplex SDS Survey)](https://arxiv.org/abs/2606.19453) | 2026 | EMNLP | [Paper](https://arxiv.org/abs/2606.19453) · [Project](https://github.com/MM-Speech/DuplexSurvey) |
+| [Evaluating Real-Time Voice Agents](https://arxiv.org/abs/2609.30798) | 2026 | arXiv | [Paper](https://arxiv.org/abs/2609.30798) |
 
-Please keep each entry under the subsection that matches the survey, and
-describe the work in one factual sentence (no promotional wording).
+Please keep each entry under the subsection that matches the survey, and describe the work in one factual sentence (no promotional wording).
 
 ## Contributing
 
