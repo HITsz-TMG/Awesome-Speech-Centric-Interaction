@@ -121,7 +121,7 @@
 | **2026.11** | **MOSS-Live** | OpenMOSS | Real-Time Omni + Tool Coordination | Open audiovisual duplex with tool coordination. | [Code](https://github.com/OpenMOSS/MOSS-Live) |
 | **2026.09** | **Realtime-Venus** | Ant Group & THU | Dual-Loop Audio–Visual Delegation | Open 9B dual-loop audiovisual async delegation. | [Paper](https://arxiv.org/abs/2609.13814) · [Code](https://github.com/inclusionAI/Realtime-Venus) · [Model](https://huggingface.co/inclusionAI/Realtime-Venus) |
 | **2026.09** | **StepAudio 3 Realtime** | StepFun | Parallel Think–Speak–Act | Parallel private thinking, speaking, and tools. | [Paper](https://arxiv.org/abs/2609.14005) · [Project](https://stepaudiollm.github.io/step-audio-3-realtime/) |
-| **2026.07** | **Lychee-FD** | HITsz-TMG | Native Full-Duplex SLM | Hierarchical modality separation + semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
+| **2026.07** | **Lychee-FD** | HITsz Lychee Team | Native Full-Duplex SLM | Hierarchical modality separation + semantic alignment. | [Paper](https://doi.org/10.18653/v1/2026.acl-long.419) · [Code](https://github.com/HITsz-TMG/Lychee-FD) |
 | **2026.05** | **Interaction Models** | Thinking Machines | Real-Time Frontend → Backend | Foundational frontend–backend delegation paradigm. | [Blog](https://thinkingmachines.ai/blog/interaction-models/) |
 | **2026.04** | **MiniCPM-o 4.5** | OpenBMB | Native Omni-Modal Full-Duplex | Open omni duplex with playback-aligned TAIL. | [Paper](https://arxiv.org/abs/2604.27393) · [Code](https://github.com/OpenBMB/MiniCPM-V) · [Model](https://huggingface.co/openbmb/MiniCPM-o-4_5) |
 
