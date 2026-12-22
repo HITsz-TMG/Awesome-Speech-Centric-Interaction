@@ -479,6 +479,7 @@ backbone.
 | [Dive Makeup](https://github.com/web-casa/divemakeup) | 2026 | GitHub | Cascaded Tool Orchestration | Pure Go runtime + BYOK / MCP → Win/Mac/Linux OS | Lightweight cross-platform Go desktop agent emphasizing read-only default safety mode and Keychain credential isolation. | [Code](https://github.com/web-casa/divemakeup) |
 | [Doppio](https://github.com/bigai-nlco/Doppio) | 2026 | GitHub | Native Omni Tool Use and Runtime Coordination | Full-duplex voice + Jev fast decision → macOS actions | Open-source full-duplex macOS desktop agent from BIGAI NLCo that listens while speaking and acting, enabling mid-execution spoken corrections. | [Code](https://github.com/bigai-nlco/Doppio) |
 | [Jiwa](https://github.com/AryaBandhu/jiwa) | 2026 | GitHub (MIT) | Cascaded Tool Orchestration | Multilingual voice commands → desktop actions | Controls Windows and macOS apps in Hindi, English, or Hinglish, including follow-up commands that refine a pointer target. | [Code](https://github.com/AryaBandhu/jiwa) |
+| [Kalino](https://github.com/anycua/kalino) | 2026 | GitHub (Apache-2.0) | Cascaded Tool Orchestration | Uses partial transcripts to plan desktop actions while the user is still speaking. | [Code](https://github.com/anycua/kalino) · [Docs](https://heykalino.com/docs/) |
 
 #### 4.2 Interaction with Agents
 
