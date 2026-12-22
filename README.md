@@ -100,7 +100,7 @@
       <a href="https://github.com/BOT-HARI-01/opendive"><img src="assets/logos/opendive.png" width="44" height="44" alt="OpenDive"/><br/><b>OpenDive</b></a>
     </td>
     <td align="center" valign="middle" width="180" height="100">
-      <a href="#41-interaction-with-tool-environment"><img src="assets/logos/more_oss.png" width="44" height="44" alt="More Open-Source Skydive"/><br/><b>More Voice Agents</b></a>
+      <a href="#4-agentic-speech-interaction"><img src="assets/logos/more_oss.png" width="44" height="44" alt="More Open-Source Skydive"/><br/><b>More Voice Agents</b></a>
     </td>
   </tr>
 </table>
