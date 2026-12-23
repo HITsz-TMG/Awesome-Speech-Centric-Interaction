@@ -6,7 +6,7 @@
 
 **From Spoken Language Models to Real-Time Interaction, Multi-Agent Collaboration, and Embodied Interaction**
 
-[![Papers](https://img.shields.io/badge/Survey-58_Pages-b31b1b.svg)](https://www.researchgate.net/publication/419392679_Towards_Co-Perception_Co-Thinking_and_Coordination_A_Review_of_Speech-Centric_Interaction_in_SLMs)
+[![Papers](https://img.shields.io/badge/Survey-58_Pages-b31b1b.svg)](https://www.alphaxiv.org/abs/2612.speech-centric-interaction-slms-review)
 [![Taxonomy](https://img.shields.io/badge/Curated_Works-267+_Papers-blue.svg)](#taxonomy)
 [![Benchmarks](https://img.shields.io/badge/Voice_Agent_Benchmarks-20+_Suites-purple.svg)](#agentic-interaction-and-memory)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
