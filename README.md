@@ -12,7 +12,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](#contributing)
 
-[🔥 Frontier Radar](#-frontier-radar-late-2026-wave) · [🧭 Our Vision](#-our-vision) · [🗺️ Paper](https://www.researchgate.net/publication/419392679_Towards_Co-Perception_Co-Thinking_and_Coordination_A_Review_of_Speech-Centric_Interaction_in_SLMs) · [🤝 Contribute](#contributing)
+[🔥 Frontier Radar](#-frontier-radar-late-2026-wave) · [🧭 Our Vision](#-our-vision) · [🗺️ Paper](https://www.alphaxiv.org/abs/2612.speech-centric-interaction-slms-review) · [🤝 Contribute](#contributing)
 
 </div>
 
