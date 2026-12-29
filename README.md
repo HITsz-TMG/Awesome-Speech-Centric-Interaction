@@ -443,6 +443,7 @@ backbone.
 | [Doppio](https://github.com/bigai-nlco/Doppio) | 2026 | GitHub | Native Omni Tool Use and Runtime Coordination | Full-duplex voice + Jev fast decision → macOS actions | Open-source full-duplex macOS desktop agent from BIGAI NLCo that listens while speaking and acting, enabling mid-execution spoken corrections. | [Code](https://github.com/bigai-nlco/Doppio) |
 | [Jiwa](https://github.com/AryaBandhu/jiwa) | 2026 | GitHub (MIT) | Cascaded Tool Orchestration | Multilingual voice commands → desktop actions | Controls Windows and macOS apps in Hindi, English, or Hinglish, including follow-up commands that refine a pointer target. | [Code](https://github.com/AryaBandhu/jiwa) |
 | [Kalino](https://github.com/anycua/kalino) | 2026 | GitHub (Apache-2.0) | Cascaded Tool Orchestration | Uses partial transcripts to plan desktop actions while the user is still speaking. | [Code](https://github.com/anycua/kalino) · [Docs](https://heykalino.com/docs/) |
+| [StarDive](https://github.com/starixs/StarDive) | 2026 | GitHub (PolyForm NC + MIT) | Cascaded Tool Orchestration | AudioGate + 4-branch arbiter + Metal/D3D11 FastBrain → macOS/Windows AX & UIA | Native macOS (Swift 6) and Windows (Rust/Tauri) voice-and-screen desktop agent with background AX control, floating Agent Island, A2UI widgets, local ASR/Ollama, and 11 MCP tools. | [Code](https://github.com/starixs/StarDive) · [Docs](https://starixs.github.io/StarDive/) |
 
 #### 4.2 Interaction with Agents
 
