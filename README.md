@@ -25,7 +25,7 @@
 > - **[🤖 Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Delegation, Robotic Embodiment, and Memory.
 > - 🏆 **From Our Team:** Explore our native full-duplex SLM **[Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD)** *(ACL'26 Outstanding Paper)*
 
-## 🔥 Frontier Radar: Open-Source Skydive Alternatives & Real-Time Voice Agents
+## 🔥 Frontier Radar: Open-Source Skydive & Real-Time Voice Agents
 
 ### 🏆 Industry Frontier
 
