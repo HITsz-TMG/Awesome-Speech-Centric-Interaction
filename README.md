@@ -12,7 +12,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](#contributing)
 
-[🔥 Frontier Radar](#-frontier-radar-open-source-skydive-alternatives--real-time-voice-agents) · [🧭 Our Vision](#-our-vision) · [🗺️ Paper](https://www.alphaxiv.org/abs/2612.speech-centric-interaction-slms-review) · [🤝 Contribute](#contributing)
+[🔥 Frontier Radar](#-frontier-radar-open-source-skydive--real-time-voice-agents) · [🧭 Our Vision](#-our-vision) · [🗺️ Paper](https://www.alphaxiv.org/abs/2612.speech-centric-interaction-slms-review) · [🤝 Contribute](#contributing)
 
 </div>
 
@@ -20,8 +20,8 @@
 > **🔥 Tracking the Dec 2026 Full-Duplex Inflection Wave (`OpenAI Skydive`, `GPT-Live-1.2`, `Gemini Live Duplex 1`, `Inkling Interaction`, `Meta Muse Realtime`)?**
 > Speech AI is crossing the inflection point from conversing naturally to **listening, seeing, thinking, speaking, and acting concurrently on a shared timeline.**
 >
-> - **[⚡ Frontier Radar & Icon Map](#-frontier-radar-open-source-skydive-alternatives--real-time-voice-agents)** — Visual landscape of the Dec 2026 full-duplex interaction wave.
-> - **[🛠️ Open-Source Voice-to-Desktop Ecosystem](#-open-source-full-duplex-flagships--skydive-ecosystem)** — Tracking open-source Skydive project.
+> - **[⚡ Frontier Radar & Icon Map](#-frontier-radar-open-source-skydive--real-time-voice-agents)** — Visual landscape of the Dec 2026 full-duplex interaction wave.
+> - **[🛠️ Open-Source Voice-to-Desktop Ecosystem](#-open-source)** — Tracking open-source Skydive project.
 > - **[🤖 Agentic Speech Interaction](#4-agentic-speech-interaction)** — Tools, Multi-Agent Delegation, Robotic Embodiment, and Memory.
 > - 🏆 **From Our Team:** Explore our native full-duplex SLM **[Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD)** *(ACL'26 Outstanding Paper)*
 
