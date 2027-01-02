@@ -667,11 +667,12 @@ If you notice a missing paper, open-source model, benchmark, or recent breakthro
 If you find this survey or repository useful for your research, please consider starring the repo and citing our work:
 
 ```bibtex
-@article{liu2026speechcentric,
-  title   = {Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs},
-  author  = {Liu, Zhenyu and Li, Yunxin and Zhao, Longteng and Chen, Taihua and Liu, Zexian and Teng, Qixun and Zhang, Xuanyu and Rong, Yitian and Sun, Zhaokai and Wang, Kuang and others and Hu, Baotian and Li, Haizhou and Zhang, Min},
-  journal = {arXiv preprint},
-  year    = {2026}
+@misc{2612.speech-centric-interaction-slms-review,
+      title={Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs},
+      author={Zhenyu Liu and Yunxin Li and Longteng Zhao and Taihua Chen and Zexian Liu and Qixun Teng and Xuanyu Zhang and Yitian Rong and Zhaokai Sun and Kuang Wang and Shuhan Zhang and Liang Zhou and Yunbiao Kuang and Yunrong Ma and Mingda Wang and Yuxiang Song and Zhanxun Liu and Sixang Lv and Xiwen Zhu and Bo Chen and Tianxiang Cao and Longshuai Xiao and Wang Geng and Rui Liu and Youcheng Pan and Shuai Wang and Zhengjun Yue and Xie Chen and Baotian Hu and Haizhou Li and Min Zhang},
+      year={2026},
+      publisher={alphaXiv},
+      url={https://www.alphaxiv.org/abs/2612.speech-centric-interaction-slms-review},
 }
 ```
 
